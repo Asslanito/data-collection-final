@@ -1,4 +1,7 @@
-# USGS earthquake data pipeline
+# Data Collection Final
+
+**Project:** Earthquake Magnitude and Depth Analysis  
+**Group:** Yessenbayev Akhmetali, Maksut Bekzat, Yermyrzayev Aslan
 
 The pipeline uses Playwright to read the [USGS weekly earthquake list](https://earthquake.usgs.gov/earthquakes/map/?range=week&magnitude=all&timeZone=utc). One row represents one displayed event. The sample contains a slice of the weekly list, starting with the newest entries available at collection time.
 
