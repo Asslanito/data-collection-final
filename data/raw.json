@@ -1,0 +1,5593 @@
+{
+ "source": "https://earthquake.usgs.gov/earthquakes/map/?range=week&magnitude=all&timeZone=utc",
+ "captured_utc": "2026-12-01T19:23:40.638962+00:00",
+ "batches": 12,
+ "fields": [
+  "magnitude",
+  "place",
+  "time",
+  "depth"
+ ],
+ "rows": [
+  [
+   "1.5",
+   "4 km NNW of The Geysers, CA",
+   "2026-12-01 19:14:13 (UTC)",
+   "3.0 km"
+  ],
+  [
+   "4.1",
+   "54 km S of Adak, Alaska",
+   "2026-12-01 18:45:48 (UTC)",
+   "38.5 km"
+  ],
+  [
+   "1.7",
+   "33 km SE of Mina, Nevada",
+   "2026-12-01 18:43:19 (UTC)",
+   "0.8 km"
+  ],
+  [
+   "2.0",
+   "29 km S of Chickaloon, Alaska",
+   "2026-12-01 18:42:38 (UTC)",
+   "7.9 km"
+  ],
+  [
+   "2.1",
+   "12 km SSW of Point Possession, Alaska",
+   "2026-12-01 18:40:11 (UTC)",
+   "14.3 km"
+  ],
+  [
+   "1.3",
+   "27 km ENE of Pine Valley, CA",
+   "2026-12-01 18:38:23 (UTC)",
+   "11.0 km"
+  ],
+  [
+   "0.8",
+   "5 km NW of The Geysers, CA",
+   "2026-12-01 18:26:27 (UTC)",
+   "3.6 km"
+  ],
+  [
+   "0.6",
+   "80 km NW of Ninilchik, Alaska",
+   "2026-12-01 18:17:44 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "4.2",
+   "9 km ENE of Guaymate, Dominican Republic",
+   "2026-12-01 17:58:43 (UTC)",
+   "124.0 km"
+  ],
+  [
+   "2.1",
+   "28 km W of Anchor Point, Alaska",
+   "2026-12-01 17:42:42 (UTC)",
+   "73.2 km"
+  ],
+  [
+   "2.4",
+   "17 km WNW of Malibu, CA",
+   "2026-12-01 17:41:42 (UTC)",
+   "16.3 km"
+  ],
+  [
+   "1.6",
+   "16 km SE of Silver Springs, Nevada",
+   "2026-12-01 17:38:46 (UTC)",
+   "4.4 km"
+  ],
+  [
+   "1.7",
+   "55 km NW of Tatitlek, Alaska",
+   "2026-12-01 17:29:13 (UTC)",
+   "18.7 km"
+  ],
+  [
+   "2.8",
+   "67 km NE of Cruz Bay, U.S. Virgin Islands",
+   "2026-12-01 17:15:14 (UTC)",
+   "36.2 km"
+  ],
+  [
+   "1.2",
+   "78 km NNW of Karluk, Alaska",
+   "2026-12-01 17:00:16 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "2.3",
+   "7 km SSE of Ponce, Puerto Rico",
+   "2026-12-01 17:00:12 (UTC)",
+   "13.8 km"
+  ],
+  [
+   "0.5",
+   "68 km ENE of Pedro Bay, Alaska",
+   "2026-12-01 16:58:03 (UTC)",
+   "0.0 km"
+  ],
+  [
+   "0.8",
+   "3 km ESE of The Geysers, CA",
+   "2026-12-01 16:57:50 (UTC)",
+   "1.2 km"
+  ],
+  [
+   "0.9",
+   "2 km NW of The Geysers, CA",
+   "2026-12-01 16:52:44 (UTC)",
+   "2.0 km"
+  ],
+  [
+   "1.6",
+   "5 km E of Lakeside, CA",
+   "2026-12-01 16:47:24 (UTC)",
+   "14.8 km"
+  ],
+  [
+   "2.6",
+   "12 km ESE of Chenega, Alaska",
+   "2026-12-01 16:46:30 (UTC)",
+   "20.1 km"
+  ],
+  [
+   "3.2",
+   "18 km S of Nixon, Texas",
+   "2026-12-01 16:38:30 (UTC)",
+   "7.0 km"
+  ],
+  [
+   "1.8",
+   "16 km ENE of Silver Springs, Alaska",
+   "2026-12-01 16:34:09 (UTC)",
+   "5.6 km"
+  ],
+  [
+   "1.8",
+   "25 km SSW of Bodfish, CA",
+   "2026-12-01 16:23:54 (UTC)",
+   "4.8 km"
+  ],
+  [
+   "4.8",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-12-01 15:59:41 (UTC)",
+   "9.2 km"
+  ],
+  [
+   "3.7",
+   "281 km ESE of Attu Station, Alaska",
+   "2026-12-01 15:54:21 (UTC)",
+   "6.8 km"
+  ],
+  [
+   "2.0",
+   "6 km S of Nikolaevsk, Alaska",
+   "2026-12-01 15:36:57 (UTC)",
+   "60.1 km"
+  ],
+  [
+   "3.2",
+   "22 km WSW of Denali Park, Alaska",
+   "2026-12-01 15:27:37 (UTC)",
+   "113.1 km"
+  ],
+  [
+   "4.6",
+   "13 km ESE of Bagadó, Colombia",
+   "2026-12-01 15:27:16 (UTC)",
+   "111.6 km"
+  ],
+  [
+   "1.1",
+   "3 km WSW of Muscoy, CA",
+   "2026-12-01 15:19:59 (UTC)",
+   "2.8 km"
+  ],
+  [
+   "2.0",
+   "7 km WSW of Hermosa Beach, CA",
+   "2026-12-01 15:18:52 (UTC)",
+   "13.8 km"
+  ],
+  [
+   "0.7",
+   "6 km W of Cobb, CA",
+   "2026-12-01 14:42:10 (UTC)",
+   "2.2 km"
+  ],
+  [
+   "1.0",
+   "6 km W of Cobb, CA",
+   "2026-12-01 14:34:17 (UTC)",
+   "1.6 km"
+  ],
+  [
+   "1.1",
+   "8 km NW of The Geysers, CA",
+   "2026-12-01 14:29:39 (UTC)",
+   "1.9 km"
+  ],
+  [
+   "1.0",
+   "2 km NW of The Geysers, CA",
+   "2026-12-01 14:24:49 (UTC)",
+   "2.1 km"
+  ],
+  [
+   "1.3",
+   "16 km SW of Olancha, CA",
+   "2026-12-01 14:23:07 (UTC)",
+   "6.4 km"
+  ],
+  [
+   "1.4",
+   "14 km SW of Olancha, CA",
+   "2026-12-01 14:21:00 (UTC)",
+   "9.8 km"
+  ],
+  [
+   "1.7",
+   "10 km E of Tyonek, Alaska",
+   "2026-12-01 14:02:04 (UTC)",
+   "61.0 km"
+  ],
+  [
+   "1.1",
+   "8 km NE of Oak Bay, Canada",
+   "2026-12-01 13:48:36 (UTC)",
+   "43.2 km"
+  ],
+  [
+   "2.2",
+   "6 km W of Hermosa Beach, CA",
+   "2026-12-01 13:38:05 (UTC)",
+   "14.4 km"
+  ],
+  [
+   "1.3",
+   "131 km SE of McCarthy, Alaska",
+   "2026-12-01 13:35:10 (UTC)",
+   "12.3 km"
+  ],
+  [
+   "0.4",
+   "8 km WNW of Anza, CA",
+   "2026-12-01 13:32:22 (UTC)",
+   "12.4 km"
+  ],
+  [
+   "2.1",
+   "7 km WSW of Hermosa Beach, CA",
+   "2026-12-01 13:29:03 (UTC)",
+   "14.0 km"
+  ],
+  [
+   "1.0",
+   "86 km NNW of Karluk, Alaska",
+   "2026-12-01 13:08:43 (UTC)",
+   "6.4 km"
+  ],
+  [
+   "1.6",
+   "17 km SE of Silver Springs, Nevada",
+   "2026-12-01 13:03:48 (UTC)",
+   "8.8 km"
+  ],
+  [
+   "1.8",
+   "10 km E of Hōlualoa, Hawaii",
+   "2026-12-01 13:01:33 (UTC)",
+   "25.6 km"
+  ],
+  [
+   "2.3",
+   "8 km WSW of Manhattan Beach, CA",
+   "2026-12-01 12:58:50 (UTC)",
+   "12.5 km"
+  ],
+  [
+   "1.0",
+   "8 km NW of The Geysers, CA",
+   "2026-12-01 12:54:29 (UTC)",
+   "1.6 km"
+  ],
+  [
+   "4.5",
+   "73 km S of Shikotan, Russia",
+   "2026-12-01 12:52:48 (UTC)",
+   "46.9 km"
+  ],
+  [
+   "1.1",
+   "6 km WNW of The Geysers, CA",
+   "2026-12-01 12:51:56 (UTC)",
+   "2.6 km"
+  ],
+  [
+   "0.7",
+   "6 km WNW of Cobb, CA",
+   "2026-12-01 12:50:57 (UTC)",
+   "1.5 km"
+  ],
+  [
+   "0.8",
+   "79 km NW of Ninilchik, Alaska",
+   "2026-12-01 12:47:58 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "1.9",
+   "5 km SSW of Pāhala, Hawaii",
+   "2026-12-01 12:47:51 (UTC)",
+   "30.1 km"
+  ],
+  [
+   "4.3",
+   "285 km ESE of Attu Station, Alaska",
+   "2026-12-01 12:40:09 (UTC)",
+   "14.2 km"
+  ],
+  [
+   "2.1",
+   "9 km WSW of Manhattan Beach, CA",
+   "2026-12-01 12:24:37 (UTC)",
+   "11.1 km"
+  ],
+  [
+   "2.8",
+   "12 km SW of Jal, New Mexico",
+   "2026-12-01 12:11:40 (UTC)",
+   "7.3 km"
+  ],
+  [
+   "2.3",
+   "7 km SSE of Ponce, Puerto Rico",
+   "2026-12-01 17:00:12 (UTC)",
+   "13.8 km"
+  ],
+  [
+   "0.5",
+   "68 km ENE of Pedro Bay, Alaska",
+   "2026-12-01 16:58:03 (UTC)",
+   "0.0 km"
+  ],
+  [
+   "0.8",
+   "3 km ESE of The Geysers, CA",
+   "2026-12-01 16:57:50 (UTC)",
+   "1.2 km"
+  ],
+  [
+   "0.9",
+   "2 km NW of The Geysers, CA",
+   "2026-12-01 16:52:44 (UTC)",
+   "2.0 km"
+  ],
+  [
+   "1.6",
+   "5 km E of Lakeside, CA",
+   "2026-12-01 16:47:24 (UTC)",
+   "14.8 km"
+  ],
+  [
+   "2.6",
+   "12 km ESE of Chenega, Alaska",
+   "2026-12-01 16:46:30 (UTC)",
+   "20.1 km"
+  ],
+  [
+   "3.2",
+   "18 km S of Nixon, Texas",
+   "2026-12-01 16:38:30 (UTC)",
+   "7.0 km"
+  ],
+  [
+   "1.8",
+   "16 km ENE of Silver Springs, Alaska",
+   "2026-12-01 16:34:09 (UTC)",
+   "5.6 km"
+  ],
+  [
+   "1.8",
+   "25 km SSW of Bodfish, CA",
+   "2026-12-01 16:23:54 (UTC)",
+   "4.8 km"
+  ],
+  [
+   "4.8",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-12-01 15:59:41 (UTC)",
+   "9.2 km"
+  ],
+  [
+   "3.7",
+   "281 km ESE of Attu Station, Alaska",
+   "2026-12-01 15:54:21 (UTC)",
+   "6.8 km"
+  ],
+  [
+   "2.0",
+   "6 km S of Nikolaevsk, Alaska",
+   "2026-12-01 15:36:57 (UTC)",
+   "60.1 km"
+  ],
+  [
+   "3.2",
+   "22 km WSW of Denali Park, Alaska",
+   "2026-12-01 15:27:37 (UTC)",
+   "113.1 km"
+  ],
+  [
+   "4.6",
+   "13 km ESE of Bagadó, Colombia",
+   "2026-12-01 15:27:16 (UTC)",
+   "111.6 km"
+  ],
+  [
+   "1.1",
+   "3 km WSW of Muscoy, CA",
+   "2026-12-01 15:19:59 (UTC)",
+   "2.8 km"
+  ],
+  [
+   "2.0",
+   "7 km WSW of Hermosa Beach, CA",
+   "2026-12-01 15:18:52 (UTC)",
+   "13.8 km"
+  ],
+  [
+   "0.7",
+   "6 km W of Cobb, CA",
+   "2026-12-01 14:42:10 (UTC)",
+   "2.2 km"
+  ],
+  [
+   "1.0",
+   "6 km W of Cobb, CA",
+   "2026-12-01 14:34:17 (UTC)",
+   "1.6 km"
+  ],
+  [
+   "1.1",
+   "8 km NW of The Geysers, CA",
+   "2026-12-01 14:29:39 (UTC)",
+   "1.9 km"
+  ],
+  [
+   "1.0",
+   "2 km NW of The Geysers, CA",
+   "2026-12-01 14:24:49 (UTC)",
+   "2.1 km"
+  ],
+  [
+   "1.3",
+   "16 km SW of Olancha, CA",
+   "2026-12-01 14:23:07 (UTC)",
+   "6.4 km"
+  ],
+  [
+   "1.4",
+   "14 km SW of Olancha, CA",
+   "2026-12-01 14:21:00 (UTC)",
+   "9.8 km"
+  ],
+  [
+   "1.7",
+   "10 km E of Tyonek, Alaska",
+   "2026-12-01 14:02:04 (UTC)",
+   "61.0 km"
+  ],
+  [
+   "1.1",
+   "8 km NE of Oak Bay, Canada",
+   "2026-12-01 13:48:36 (UTC)",
+   "43.2 km"
+  ],
+  [
+   "2.2",
+   "6 km W of Hermosa Beach, CA",
+   "2026-12-01 13:38:05 (UTC)",
+   "14.4 km"
+  ],
+  [
+   "1.3",
+   "131 km SE of McCarthy, Alaska",
+   "2026-12-01 13:35:10 (UTC)",
+   "12.3 km"
+  ],
+  [
+   "0.4",
+   "8 km WNW of Anza, CA",
+   "2026-12-01 13:32:22 (UTC)",
+   "12.4 km"
+  ],
+  [
+   "2.1",
+   "7 km WSW of Hermosa Beach, CA",
+   "2026-12-01 13:29:03 (UTC)",
+   "14.0 km"
+  ],
+  [
+   "1.0",
+   "86 km NNW of Karluk, Alaska",
+   "2026-12-01 13:08:43 (UTC)",
+   "6.4 km"
+  ],
+  [
+   "1.6",
+   "17 km SE of Silver Springs, Nevada",
+   "2026-12-01 13:03:48 (UTC)",
+   "8.8 km"
+  ],
+  [
+   "1.8",
+   "10 km E of Hōlualoa, Hawaii",
+   "2026-12-01 13:01:33 (UTC)",
+   "25.6 km"
+  ],
+  [
+   "2.3",
+   "8 km WSW of Manhattan Beach, CA",
+   "2026-12-01 12:58:50 (UTC)",
+   "12.5 km"
+  ],
+  [
+   "1.0",
+   "8 km NW of The Geysers, CA",
+   "2026-12-01 12:54:29 (UTC)",
+   "1.6 km"
+  ],
+  [
+   "4.5",
+   "73 km S of Shikotan, Russia",
+   "2026-12-01 12:52:48 (UTC)",
+   "46.9 km"
+  ],
+  [
+   "1.1",
+   "6 km WNW of The Geysers, CA",
+   "2026-12-01 12:51:56 (UTC)",
+   "2.6 km"
+  ],
+  [
+   "0.7",
+   "6 km WNW of Cobb, CA",
+   "2026-12-01 12:50:57 (UTC)",
+   "1.5 km"
+  ],
+  [
+   "0.8",
+   "79 km NW of Ninilchik, Alaska",
+   "2026-12-01 12:47:58 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "1.9",
+   "5 km SSW of Pāhala, Hawaii",
+   "2026-12-01 12:47:51 (UTC)",
+   "30.1 km"
+  ],
+  [
+   "4.3",
+   "285 km ESE of Attu Station, Alaska",
+   "2026-12-01 12:40:09 (UTC)",
+   "14.2 km"
+  ],
+  [
+   "2.1",
+   "9 km WSW of Manhattan Beach, CA",
+   "2026-12-01 12:24:37 (UTC)",
+   "11.1 km"
+  ],
+  [
+   "2.8",
+   "12 km SW of Jal, New Mexico",
+   "2026-12-01 12:11:40 (UTC)",
+   "7.3 km"
+  ],
+  [
+   "4.8",
+   "179 km WSW of Gorontalo, Indonesia",
+   "2026-12-01 12:11:37 (UTC)",
+   "186.3 km"
+  ],
+  [
+   "2.4",
+   "70 km E of Port Alsworth, Alaska",
+   "2026-12-01 12:07:12 (UTC)",
+   "140.0 km"
+  ],
+  [
+   "1.2",
+   "8 km NW of Pinnacles, CA",
+   "2026-12-01 12:04:13 (UTC)",
+   "5.3 km"
+  ],
+  [
+   "1.4",
+   "55 km SE of King Salmon, Alaska",
+   "2026-12-01 11:50:56 (UTC)",
+   "12.7 km"
+  ],
+  [
+   "4.3",
+   "275 km ESE of Attu Station, Alaska",
+   "2026-12-01 11:48:50 (UTC)",
+   "6.9 km"
+  ],
+  [
+   "0.6",
+   "2 km NNE of The Geysers, CA",
+   "2026-12-01 11:47:17 (UTC)",
+   "3.1 km"
+  ],
+  [
+   "2.4",
+   "88 km SE of Ugashik, Alaska",
+   "2026-12-01 11:42:27 (UTC)",
+   "6.5 km"
+  ],
+  [
+   "1.5",
+   "10 km W of Garden, Utah",
+   "2026-12-01 11:35:42 (UTC)",
+   "4.7 km"
+  ],
+  [
+   "1.3",
+   "17 km WNW of Emery, Utah",
+   "2026-12-01 11:31:10 (UTC)",
+   "-1.5 km"
+  ],
+  [
+   "1.7",
+   "5 km ESE of Honaunau-Napoopoo, Hawaii",
+   "2026-12-01 11:19:19 (UTC)",
+   "30.0 km"
+  ],
+  [
+   "1.5",
+   "16 km SE of Silver Springs, Nevada",
+   "2026-12-01 11:18:17 (UTC)",
+   "7.3 km"
+  ],
+  [
+   "2.0",
+   "174 km ESE of Cordova, Alaska",
+   "2026-12-01 11:11:47 (UTC)",
+   "27.1 km"
+  ],
+  [
+   "1.0",
+   "16 km SE of Oroville, Washington",
+   "2026-12-01 11:06:28 (UTC)",
+   "12.2 km"
+  ],
+  [
+   "2.6",
+   "14 km SE of Susitna North, Alaska",
+   "2026-12-01 11:04:32 (UTC)",
+   "37.9 km"
+  ],
+  [
+   "3.4",
+   "18 km SE of Silver Springs, Nevada",
+   "2026-12-01 10:50:38 (UTC)",
+   "5.9 km"
+  ],
+  [
+   "3.0",
+   "19 km SE of Silver Springs, Nevada",
+   "2026-12-01 10:50:16 (UTC)",
+   "6.1 km"
+  ],
+  [
+   "1.7",
+   "8 km NNW of Pinnacles, CA",
+   "2026-12-01 10:50:15 (UTC)",
+   "-0.4 km"
+  ],
+  [
+   "2.4",
+   "19 km SE of Silver Springs, Nevada",
+   "2026-12-01 10:50:02 (UTC)",
+   "7.0 km"
+  ],
+  [
+   "2.0",
+   "26 km SE of Susitna North, Alaska",
+   "2026-12-01 10:47:02 (UTC)",
+   "42.2 km"
+  ],
+  [
+   "1.6",
+   "6 km NW of The Geysers, CA",
+   "2026-12-01 10:46:48 (UTC)",
+   "3.3 km"
+  ],
+  [
+   "1.0",
+   "6 km WNW of Cobb, CA",
+   "2026-12-01 10:44:34 (UTC)",
+   "2.2 km"
+  ],
+  [
+   "0.5",
+   "10 km E of Desert Hot Springs, CA",
+   "2026-12-01 10:40:30 (UTC)",
+   "6.2 km"
+  ],
+  [
+   "2.1",
+   "5 km ENE of La Parguera, Puerto Rico",
+   "2026-12-01 10:32:21 (UTC)",
+   "6.8 km"
+  ],
+  [
+   "4.4",
+   "31 km NE of Codrington, Antigua and Barbuda",
+   "2026-12-01 10:32:11 (UTC)",
+   "28.5 km"
+  ],
+  [
+   "1.7",
+   "45 km N of Larsen Bay, Alaska",
+   "2026-12-01 10:23:55 (UTC)",
+   "56.9 km"
+  ],
+  [
+   "2.2",
+   "51 km N of Valdez, Alaska",
+   "2026-12-01 10:13:33 (UTC)",
+   "19.2 km"
+  ],
+  [
+   "1.0",
+   "24 km SSW of Kanosh, Utah",
+   "2026-12-01 10:12:27 (UTC)",
+   "1.1 km"
+  ],
+  [
+   "1.7",
+   "12 km N of Four Mile Road, Alaska",
+   "2026-12-01 10:08:56 (UTC)",
+   "0.6 km"
+  ],
+  [
+   "2.2",
+   "10 km WNW of Cohoe, Alaska",
+   "2026-12-01 10:03:04 (UTC)",
+   "65.4 km"
+  ],
+  [
+   "2.1",
+   "11 km E of Pāhala, Hawaii",
+   "2026-12-01 09:56:55 (UTC)",
+   "31.0 km"
+  ],
+  [
+   "4.9",
+   "45 km ESE of Īlām, Iran",
+   "2026-12-01 09:56:27 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "0.5",
+   "25 km SSW of Mammoth, Wyoming",
+   "2026-12-01 09:55:28 (UTC)",
+   "7.0 km"
+  ],
+  [
+   "2.4",
+   "41 km E of Ugashik, Alaska",
+   "2026-12-01 09:55:05 (UTC)",
+   "113.1 km"
+  ],
+  [
+   "0.8",
+   "26 km SSW of Mammoth, Wyoming",
+   "2026-12-01 09:54:44 (UTC)",
+   "4.6 km"
+  ],
+  [
+   "0.2",
+   "8 km NW of The Geysers, CA",
+   "2026-12-01 09:52:47 (UTC)",
+   "0.9 km"
+  ],
+  [
+   "1.5",
+   "8 km NW of The Geysers, CA",
+   "2026-12-01 09:51:01 (UTC)",
+   "2.0 km"
+  ],
+  [
+   "1.7",
+   "17 km SE of Silver Springs, Nevada",
+   "2026-12-01 09:50:24 (UTC)",
+   "3.5 km"
+  ],
+  [
+   "1.2",
+   "16 km WSW of Johannesburg, CA",
+   "2026-12-01 09:49:14 (UTC)",
+   "7.4 km"
+  ],
+  [
+   "3.6",
+   "238 km SE of Chiniak, Alaska",
+   "2026-12-01 09:42:30 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.8",
+   "179 km WSW of Gorontalo, Indonesia",
+   "2026-12-01 12:11:37 (UTC)",
+   "186.3 km"
+  ],
+  [
+   "2.4",
+   "70 km E of Port Alsworth, Alaska",
+   "2026-12-01 12:07:12 (UTC)",
+   "140.0 km"
+  ],
+  [
+   "1.2",
+   "8 km NW of Pinnacles, CA",
+   "2026-12-01 12:04:13 (UTC)",
+   "5.3 km"
+  ],
+  [
+   "1.4",
+   "55 km SE of King Salmon, Alaska",
+   "2026-12-01 11:50:56 (UTC)",
+   "12.7 km"
+  ],
+  [
+   "4.3",
+   "275 km ESE of Attu Station, Alaska",
+   "2026-12-01 11:48:50 (UTC)",
+   "6.9 km"
+  ],
+  [
+   "0.6",
+   "2 km NNE of The Geysers, CA",
+   "2026-12-01 11:47:17 (UTC)",
+   "3.1 km"
+  ],
+  [
+   "2.4",
+   "88 km SE of Ugashik, Alaska",
+   "2026-12-01 11:42:27 (UTC)",
+   "6.5 km"
+  ],
+  [
+   "1.5",
+   "10 km W of Garden, Utah",
+   "2026-12-01 11:35:42 (UTC)",
+   "4.7 km"
+  ],
+  [
+   "1.3",
+   "17 km WNW of Emery, Utah",
+   "2026-12-01 11:31:10 (UTC)",
+   "-1.5 km"
+  ],
+  [
+   "1.7",
+   "5 km ESE of Honaunau-Napoopoo, Hawaii",
+   "2026-12-01 11:19:19 (UTC)",
+   "30.0 km"
+  ],
+  [
+   "1.5",
+   "16 km SE of Silver Springs, Nevada",
+   "2026-12-01 11:18:17 (UTC)",
+   "7.3 km"
+  ],
+  [
+   "2.0",
+   "174 km ESE of Cordova, Alaska",
+   "2026-12-01 11:11:47 (UTC)",
+   "27.1 km"
+  ],
+  [
+   "1.0",
+   "16 km SE of Oroville, Washington",
+   "2026-12-01 11:06:28 (UTC)",
+   "12.2 km"
+  ],
+  [
+   "2.6",
+   "14 km SE of Susitna North, Alaska",
+   "2026-12-01 11:04:32 (UTC)",
+   "37.9 km"
+  ],
+  [
+   "3.4",
+   "18 km SE of Silver Springs, Nevada",
+   "2026-12-01 10:50:38 (UTC)",
+   "5.9 km"
+  ],
+  [
+   "3.0",
+   "19 km SE of Silver Springs, Nevada",
+   "2026-12-01 10:50:16 (UTC)",
+   "6.1 km"
+  ],
+  [
+   "1.7",
+   "8 km NNW of Pinnacles, CA",
+   "2026-12-01 10:50:15 (UTC)",
+   "-0.4 km"
+  ],
+  [
+   "2.4",
+   "19 km SE of Silver Springs, Nevada",
+   "2026-12-01 10:50:02 (UTC)",
+   "7.0 km"
+  ],
+  [
+   "2.0",
+   "26 km SE of Susitna North, Alaska",
+   "2026-12-01 10:47:02 (UTC)",
+   "42.2 km"
+  ],
+  [
+   "1.6",
+   "6 km NW of The Geysers, CA",
+   "2026-12-01 10:46:48 (UTC)",
+   "3.3 km"
+  ],
+  [
+   "1.0",
+   "6 km WNW of Cobb, CA",
+   "2026-12-01 10:44:34 (UTC)",
+   "2.2 km"
+  ],
+  [
+   "0.5",
+   "10 km E of Desert Hot Springs, CA",
+   "2026-12-01 10:40:30 (UTC)",
+   "6.2 km"
+  ],
+  [
+   "2.1",
+   "5 km ENE of La Parguera, Puerto Rico",
+   "2026-12-01 10:32:21 (UTC)",
+   "6.8 km"
+  ],
+  [
+   "4.4",
+   "31 km NE of Codrington, Antigua and Barbuda",
+   "2026-12-01 10:32:11 (UTC)",
+   "28.5 km"
+  ],
+  [
+   "1.7",
+   "45 km N of Larsen Bay, Alaska",
+   "2026-12-01 10:23:55 (UTC)",
+   "56.9 km"
+  ],
+  [
+   "2.2",
+   "51 km N of Valdez, Alaska",
+   "2026-12-01 10:13:33 (UTC)",
+   "19.2 km"
+  ],
+  [
+   "1.0",
+   "24 km SSW of Kanosh, Utah",
+   "2026-12-01 10:12:27 (UTC)",
+   "1.1 km"
+  ],
+  [
+   "1.7",
+   "12 km N of Four Mile Road, Alaska",
+   "2026-12-01 10:08:56 (UTC)",
+   "0.6 km"
+  ],
+  [
+   "2.2",
+   "10 km WNW of Cohoe, Alaska",
+   "2026-12-01 10:03:04 (UTC)",
+   "65.4 km"
+  ],
+  [
+   "2.1",
+   "11 km E of Pāhala, Hawaii",
+   "2026-12-01 09:56:55 (UTC)",
+   "31.0 km"
+  ],
+  [
+   "4.9",
+   "45 km ESE of Īlām, Iran",
+   "2026-12-01 09:56:27 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "0.5",
+   "25 km SSW of Mammoth, Wyoming",
+   "2026-12-01 09:55:28 (UTC)",
+   "7.0 km"
+  ],
+  [
+   "2.4",
+   "41 km E of Ugashik, Alaska",
+   "2026-12-01 09:55:05 (UTC)",
+   "113.1 km"
+  ],
+  [
+   "0.8",
+   "26 km SSW of Mammoth, Wyoming",
+   "2026-12-01 09:54:44 (UTC)",
+   "4.6 km"
+  ],
+  [
+   "0.2",
+   "8 km NW of The Geysers, CA",
+   "2026-12-01 09:52:47 (UTC)",
+   "0.9 km"
+  ],
+  [
+   "1.5",
+   "8 km NW of The Geysers, CA",
+   "2026-12-01 09:51:01 (UTC)",
+   "2.0 km"
+  ],
+  [
+   "1.7",
+   "17 km SE of Silver Springs, Nevada",
+   "2026-12-01 09:50:24 (UTC)",
+   "3.5 km"
+  ],
+  [
+   "1.2",
+   "16 km WSW of Johannesburg, CA",
+   "2026-12-01 09:49:14 (UTC)",
+   "7.4 km"
+  ],
+  [
+   "3.6",
+   "238 km SE of Chiniak, Alaska",
+   "2026-12-01 09:42:30 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "0.3",
+   "19 km ENE of Hebgen Lake Estates, Montana",
+   "2026-12-01 09:40:15 (UTC)",
+   "6.3 km"
+  ],
+  [
+   "2.4",
+   "25 km WSW of Arbuckle, CA",
+   "2026-12-01 09:40:12 (UTC)",
+   "0.3 km"
+  ],
+  [
+   "0.6",
+   "78 km NW of Ninilchik, Alaska",
+   "2026-12-01 09:32:28 (UTC)",
+   "2.2 km"
+  ],
+  [
+   "5.0",
+   "south of the Fiji Islands",
+   "2026-12-01 09:26:47 (UTC)",
+   "576.4 km"
+  ],
+  [
+   "1.8",
+   "6 km WNW of The Geysers, CA",
+   "2026-12-01 09:20:18 (UTC)",
+   "2.5 km"
+  ],
+  [
+   "0.2",
+   "4 km SW of Anza, CA",
+   "2026-12-01 09:14:29 (UTC)",
+   "7.0 km"
+  ],
+  [
+   "3.9",
+   "285 km WNW of Bandon, Oregon",
+   "2026-12-01 09:07:15 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "0.3",
+   "3 km WSW of Anza, CA",
+   "2026-12-01 09:06:18 (UTC)",
+   "5.4 km"
+  ],
+  [
+   "1.0",
+   "18 km WSW of Johannesburg, CA",
+   "2026-12-01 08:55:17 (UTC)",
+   "8.8 km"
+  ],
+  [
+   "0.7",
+   "6 km N of Lake Henshaw, CA",
+   "2026-12-01 08:44:43 (UTC)",
+   "10.1 km"
+  ],
+  [
+   "1.8",
+   "1 km SSE of Viola, CA",
+   "2026-12-01 08:44:34 (UTC)",
+   "9.5 km"
+  ],
+  [
+   "2.1",
+   "8 km SE of Maria Antonia, Puerto Rico",
+   "2026-12-01 08:44:26 (UTC)",
+   "12.0 km"
+  ],
+  [
+   "1.7",
+   "31 km SE of Yosemite Valley, CA",
+   "2026-12-01 08:44:19 (UTC)",
+   "3.4 km"
+  ],
+  [
+   "1.2",
+   "10 km ENE of Ronan, Montana",
+   "2026-12-01 08:38:41 (UTC)",
+   "16.3 km"
+  ],
+  [
+   "1.9",
+   "6 km WSW of Guánica, Puerto Rico",
+   "2026-12-01 08:34:20 (UTC)",
+   "8.4 km"
+  ],
+  [
+   "0.8",
+   "3 km NE of The Geysers, CA",
+   "2026-12-01 08:31:32 (UTC)",
+   "1.0 km"
+  ],
+  [
+   "0.7",
+   "2 km ENE of The Geysers, CA",
+   "2026-12-01 08:31:00 (UTC)",
+   "1.8 km"
+  ],
+  [
+   "2.7",
+   "2 km ENE of The Geysers, CA",
+   "2026-12-01 08:30:14 (UTC)",
+   "1.3 km"
+  ],
+  [
+   "1.9",
+   "13 km SSE of Trapper Creek, Alaska",
+   "2026-12-01 08:28:08 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "2.8",
+   "17 km SSE of Ackerly, Texas",
+   "2026-12-01 08:23:07 (UTC)",
+   "6.2 km"
+  ],
+  [
+   "1.9",
+   "43 km WSW of Chenega, Alaska",
+   "2026-12-01 08:22:33 (UTC)",
+   "8.6 km"
+  ],
+  [
+   "1.9",
+   "8 km WSW of Hermosa Beach, CA",
+   "2026-12-01 08:14:56 (UTC)",
+   "10.9 km"
+  ],
+  [
+   "1.8",
+   "18 km SE of Silver Springs, Nevada",
+   "2026-12-01 08:14:07 (UTC)",
+   "5.7 km"
+  ],
+  [
+   "4.5",
+   "27 km NW of Albardón, Argentina",
+   "2026-12-01 08:03:53 (UTC)",
+   "101.7 km"
+  ],
+  [
+   "1.1",
+   "11 km WNW of Cobb, CA",
+   "2026-12-01 08:02:57 (UTC)",
+   "1.3 km"
+  ],
+  [
+   "2.3",
+   "17 km SSE of Ackerly, Texas",
+   "2026-12-01 07:54:06 (UTC)",
+   "6.2 km"
+  ],
+  [
+   "2.0",
+   "37 km NNW of Valdez, Alaska",
+   "2026-12-01 07:47:23 (UTC)",
+   "18.9 km"
+  ],
+  [
+   "1.1",
+   "4 km E of Mossyrock, Washington",
+   "2026-12-01 07:46:31 (UTC)",
+   "21.0 km"
+  ],
+  [
+   "1.9",
+   "6 km WSW of Manhattan Beach, CA",
+   "2026-12-01 07:41:01 (UTC)",
+   "13.2 km"
+  ],
+  [
+   "0.8",
+   "18 km SSE of Ackerly, Texas",
+   "2026-12-01 07:23:30 (UTC)",
+   "6.7 km"
+  ],
+  [
+   "4.8",
+   "21 km NNW of Maliana, Timor Leste",
+   "2026-12-01 07:20:46 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "1.5",
+   "17 km SSE of Ackerly, Texas",
+   "2026-12-01 07:19:27 (UTC)",
+   "6.3 km"
+  ],
+  [
+   "1.9",
+   "6 km WSW of Hermosa Beach, CA",
+   "2026-12-01 07:18:35 (UTC)",
+   "14.4 km"
+  ],
+  [
+   "3.2",
+   "17 km SSE of Ackerly, Texas",
+   "2026-12-01 07:04:52 (UTC)",
+   "5.8 km"
+  ],
+  [
+   "3.3",
+   "17 km SSE of Ackerly, Texas",
+   "2026-12-01 07:02:55 (UTC)",
+   "6.0 km"
+  ],
+  [
+   "2.1",
+   "22 km W of Petersville, Alaska",
+   "2026-12-01 06:41:34 (UTC)",
+   "90.8 km"
+  ],
+  [
+   "1.4",
+   "3 km NW of The Geysers, CA",
+   "2026-12-01 06:41:26 (UTC)",
+   "3.5 km"
+  ],
+  [
+   "2.3",
+   "8 km WSW of Manhattan Beach, CA",
+   "2026-12-01 06:18:50 (UTC)",
+   "11.4 km"
+  ],
+  [
+   "2.2",
+   "9 km NW of Pinnacles, CA",
+   "2026-12-01 06:10:59 (UTC)",
+   "5.5 km"
+  ],
+  [
+   "4.2",
+   "268 km ESE of Attu Station, Alaska",
+   "2026-12-01 05:32:18 (UTC)",
+   "8.4 km"
+  ],
+  [
+   "2.9",
+   "9 km ENE of Skwentna, Alaska",
+   "2026-12-01 05:25:20 (UTC)",
+   "79.6 km"
+  ],
+  [
+   "0.6",
+   "78 km NW of Ninilchik, Alaska",
+   "2026-12-01 09:32:28 (UTC)",
+   "2.2 km"
+  ],
+  [
+   "5.0",
+   "south of the Fiji Islands",
+   "2026-12-01 09:26:47 (UTC)",
+   "576.4 km"
+  ],
+  [
+   "1.8",
+   "6 km WNW of The Geysers, CA",
+   "2026-12-01 09:20:18 (UTC)",
+   "2.5 km"
+  ],
+  [
+   "0.2",
+   "4 km SW of Anza, CA",
+   "2026-12-01 09:14:29 (UTC)",
+   "7.0 km"
+  ],
+  [
+   "3.9",
+   "285 km WNW of Bandon, Oregon",
+   "2026-12-01 09:07:15 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "0.3",
+   "3 km WSW of Anza, CA",
+   "2026-12-01 09:06:18 (UTC)",
+   "5.4 km"
+  ],
+  [
+   "1.0",
+   "18 km WSW of Johannesburg, CA",
+   "2026-12-01 08:55:17 (UTC)",
+   "8.8 km"
+  ],
+  [
+   "0.7",
+   "6 km N of Lake Henshaw, CA",
+   "2026-12-01 08:44:43 (UTC)",
+   "10.1 km"
+  ],
+  [
+   "1.8",
+   "1 km SSE of Viola, CA",
+   "2026-12-01 08:44:34 (UTC)",
+   "9.5 km"
+  ],
+  [
+   "2.1",
+   "8 km SE of Maria Antonia, Puerto Rico",
+   "2026-12-01 08:44:26 (UTC)",
+   "12.0 km"
+  ],
+  [
+   "1.7",
+   "31 km SE of Yosemite Valley, CA",
+   "2026-12-01 08:44:19 (UTC)",
+   "3.4 km"
+  ],
+  [
+   "1.2",
+   "10 km ENE of Ronan, Montana",
+   "2026-12-01 08:38:41 (UTC)",
+   "16.3 km"
+  ],
+  [
+   "1.9",
+   "6 km WSW of Guánica, Puerto Rico",
+   "2026-12-01 08:34:20 (UTC)",
+   "8.4 km"
+  ],
+  [
+   "0.8",
+   "3 km NE of The Geysers, CA",
+   "2026-12-01 08:31:32 (UTC)",
+   "1.0 km"
+  ],
+  [
+   "0.7",
+   "2 km ENE of The Geysers, CA",
+   "2026-12-01 08:31:00 (UTC)",
+   "1.8 km"
+  ],
+  [
+   "2.7",
+   "2 km ENE of The Geysers, CA",
+   "2026-12-01 08:30:14 (UTC)",
+   "1.3 km"
+  ],
+  [
+   "1.9",
+   "13 km SSE of Trapper Creek, Alaska",
+   "2026-12-01 08:28:08 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "2.8",
+   "17 km SSE of Ackerly, Texas",
+   "2026-12-01 08:23:07 (UTC)",
+   "6.2 km"
+  ],
+  [
+   "1.9",
+   "43 km WSW of Chenega, Alaska",
+   "2026-12-01 08:22:33 (UTC)",
+   "8.6 km"
+  ],
+  [
+   "1.9",
+   "8 km WSW of Hermosa Beach, CA",
+   "2026-12-01 08:14:56 (UTC)",
+   "10.9 km"
+  ],
+  [
+   "1.8",
+   "18 km SE of Silver Springs, Nevada",
+   "2026-12-01 08:14:07 (UTC)",
+   "5.7 km"
+  ],
+  [
+   "4.5",
+   "27 km NW of Albardón, Argentina",
+   "2026-12-01 08:03:53 (UTC)",
+   "101.7 km"
+  ],
+  [
+   "1.1",
+   "11 km WNW of Cobb, CA",
+   "2026-12-01 08:02:57 (UTC)",
+   "1.3 km"
+  ],
+  [
+   "2.3",
+   "17 km SSE of Ackerly, Texas",
+   "2026-12-01 07:54:06 (UTC)",
+   "6.2 km"
+  ],
+  [
+   "2.0",
+   "37 km NNW of Valdez, Alaska",
+   "2026-12-01 07:47:23 (UTC)",
+   "18.9 km"
+  ],
+  [
+   "1.1",
+   "4 km E of Mossyrock, Washington",
+   "2026-12-01 07:46:31 (UTC)",
+   "21.0 km"
+  ],
+  [
+   "1.9",
+   "6 km WSW of Manhattan Beach, CA",
+   "2026-12-01 07:41:01 (UTC)",
+   "13.2 km"
+  ],
+  [
+   "0.8",
+   "18 km SSE of Ackerly, Texas",
+   "2026-12-01 07:23:30 (UTC)",
+   "6.7 km"
+  ],
+  [
+   "4.8",
+   "21 km NNW of Maliana, Timor Leste",
+   "2026-12-01 07:20:46 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "1.5",
+   "17 km SSE of Ackerly, Texas",
+   "2026-12-01 07:19:27 (UTC)",
+   "6.3 km"
+  ],
+  [
+   "1.9",
+   "6 km WSW of Hermosa Beach, CA",
+   "2026-12-01 07:18:35 (UTC)",
+   "14.4 km"
+  ],
+  [
+   "3.2",
+   "17 km SSE of Ackerly, Texas",
+   "2026-12-01 07:04:52 (UTC)",
+   "5.8 km"
+  ],
+  [
+   "3.3",
+   "17 km SSE of Ackerly, Texas",
+   "2026-12-01 07:02:55 (UTC)",
+   "6.0 km"
+  ],
+  [
+   "2.1",
+   "22 km W of Petersville, Alaska",
+   "2026-12-01 06:41:34 (UTC)",
+   "90.8 km"
+  ],
+  [
+   "1.4",
+   "3 km NW of The Geysers, CA",
+   "2026-12-01 06:41:26 (UTC)",
+   "3.5 km"
+  ],
+  [
+   "2.3",
+   "8 km WSW of Manhattan Beach, CA",
+   "2026-12-01 06:18:50 (UTC)",
+   "11.4 km"
+  ],
+  [
+   "2.2",
+   "9 km NW of Pinnacles, CA",
+   "2026-12-01 06:10:59 (UTC)",
+   "5.5 km"
+  ],
+  [
+   "4.2",
+   "268 km ESE of Attu Station, Alaska",
+   "2026-12-01 05:32:18 (UTC)",
+   "8.4 km"
+  ],
+  [
+   "2.9",
+   "9 km ENE of Skwentna, Alaska",
+   "2026-12-01 05:25:20 (UTC)",
+   "79.6 km"
+  ],
+  [
+   "2.3",
+   "12 km SW of Jal, New Mexico",
+   "2026-12-01 05:18:57 (UTC)",
+   "8.0 km"
+  ],
+  [
+   "1.8",
+   "79 km SSW of Harding-Birch Lakes, Alaska",
+   "2026-12-01 05:12:10 (UTC)",
+   "1.4 km"
+  ],
+  [
+   "2.2",
+   "51 km WSW of Anchor Point, Alaska",
+   "2026-12-01 05:08:51 (UTC)",
+   "88.2 km"
+  ],
+  [
+   "3.1",
+   "76 km N of Tierras Nuevas Poniente, Puerto Rico",
+   "2026-12-01 05:06:49 (UTC)",
+   "24.8 km"
+  ],
+  [
+   "1.6",
+   "17 km ENE of Tilden, Texas",
+   "2026-12-01 05:05:57 (UTC)",
+   "7.9 km"
+  ],
+  [
+   "1.6",
+   "99 km E of McCarthy, Alaska",
+   "2026-12-01 05:02:49 (UTC)",
+   "9.7 km"
+  ],
+  [
+   "0.9",
+   "13 km ENE of Springdale, Utah",
+   "2026-12-01 04:51:05 (UTC)",
+   "19.1 km"
+  ],
+  [
+   "1.3",
+   "12 km NE of Milford, Utah",
+   "2026-12-01 04:43:50 (UTC)",
+   "3.6 km"
+  ],
+  [
+   "1.6",
+   "17 km SE of Silver Springs, Nevada",
+   "2026-12-01 04:39:34 (UTC)",
+   "8.8 km"
+  ],
+  [
+   "1.6",
+   "73 km WNW of Petersville, Alaska",
+   "2026-12-01 04:32:55 (UTC)",
+   "5.6 km"
+  ],
+  [
+   "1.1",
+   "6 km WNW of Cobb, CA",
+   "2026-12-01 04:28:42 (UTC)",
+   "2.6 km"
+  ],
+  [
+   "1.8",
+   "37 km ENE of Cordova, Alaska",
+   "2026-12-01 04:20:53 (UTC)",
+   "25.8 km"
+  ],
+  [
+   "0.9",
+   "11 km NW of The Geysers, CA",
+   "2026-12-01 04:10:47 (UTC)",
+   "1.2 km"
+  ],
+  [
+   "2.3",
+   "4 km E of Karluk, Alaska",
+   "2026-12-01 04:06:32 (UTC)",
+   "53.8 km"
+  ],
+  [
+   "1.8",
+   "40 km NW of Toyah, Texas",
+   "2026-12-01 04:01:50 (UTC)",
+   "6.6 km"
+  ],
+  [
+   "1.8",
+   "52 km SSE of Whites City, New Mexico",
+   "2026-12-01 03:55:42 (UTC)",
+   "7.3 km"
+  ],
+  [
+   "1.0",
+   "6 km WNW of Cobb, CA",
+   "2026-12-01 03:55:05 (UTC)",
+   "1.9 km"
+  ],
+  [
+   "1.8",
+   "18 km SE of Silver Springs, Nevada",
+   "2026-12-01 03:48:03 (UTC)",
+   "7.5 km"
+  ],
+  [
+   "0.7",
+   "11 km NW of The Geysers, CA",
+   "2026-12-01 03:45:30 (UTC)",
+   "1.4 km"
+  ],
+  [
+   "4.3",
+   "30 km ESE of Serdar, Turkmenistan",
+   "2026-12-01 03:34:15 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "0.6",
+   "8 km WNW of Cobb, CA",
+   "2026-12-01 03:30:12 (UTC)",
+   "1.9 km"
+  ],
+  [
+   "1.0",
+   "7 km WNW of Cobb, CA",
+   "2026-12-01 03:27:12 (UTC)",
+   "1.5 km"
+  ],
+  [
+   "1.8",
+   "17 km SE of Silver Springs, Nevada",
+   "2026-12-01 03:24:49 (UTC)",
+   "6.8 km"
+  ],
+  [
+   "1.1",
+   "5 km NW of The Geysers, CA",
+   "2026-12-01 03:23:51 (UTC)",
+   "2.8 km"
+  ],
+  [
+   "1.8",
+   "11 km NE of Pāhala, Hawaii",
+   "2026-12-01 03:16:14 (UTC)",
+   "27.7 km"
+  ],
+  [
+   "2.0",
+   "22 km SW of Tyonek, Alaska",
+   "2026-12-01 03:11:51 (UTC)",
+   "74.4 km"
+  ],
+  [
+   "0.7",
+   "11 km WNW of Cobb, CA",
+   "2026-12-01 03:06:40 (UTC)",
+   "1.5 km"
+  ],
+  [
+   "4.1",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-12-01 03:02:44 (UTC)",
+   "6.2 km"
+  ],
+  [
+   "0.7",
+   "6 km W of Cobb, CA",
+   "2026-12-01 03:01:39 (UTC)",
+   "2.7 km"
+  ],
+  [
+   "4.0",
+   "298 km ESE of Attu Station, Alaska",
+   "2026-12-01 03:01:26 (UTC)",
+   "9.3 km"
+  ],
+  [
+   "1.2",
+   "73 km ENE of Port Alsworth, Alaska",
+   "2026-12-01 02:59:50 (UTC)",
+   "16.6 km"
+  ],
+  [
+   "2.5",
+   "45 km W of Anchor Point, Alaska",
+   "2026-12-01 02:55:39 (UTC)",
+   "86.4 km"
+  ],
+  [
+   "2.0",
+   "5 km NW of Pinnacles, CA",
+   "2026-12-01 02:46:12 (UTC)",
+   "6.1 km"
+  ],
+  [
+   "1.9",
+   "7 km WSW of Hermosa Beach, CA",
+   "2026-12-01 02:43:59 (UTC)",
+   "12.7 km"
+  ],
+  [
+   "4.2",
+   "44 km W of Ollagüe, Chile",
+   "2026-12-01 02:42:02 (UTC)",
+   "125.5 km"
+  ],
+  [
+   "4.3",
+   "Kermadec Islands region",
+   "2026-12-01 02:38:58 (UTC)",
+   "245.7 km"
+  ],
+  [
+   "2.9",
+   "92 km NW of Elfin Cove, Alaska",
+   "2026-12-01 02:30:32 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "1.7",
+   "46 km S of Whites City, New Mexico",
+   "2026-12-01 02:18:56 (UTC)",
+   "4.3 km"
+  ],
+  [
+   "1.1",
+   "15 km SW of Olancha, CA",
+   "2026-12-01 02:16:58 (UTC)",
+   "8.2 km"
+  ],
+  [
+   "1.0",
+   "1 km NNE of The Geysers, CA",
+   "2026-12-01 02:15:54 (UTC)",
+   "0.8 km"
+  ],
+  [
+   "1.0",
+   "15 km SW of Olancha, CA",
+   "2026-12-01 02:12:32 (UTC)",
+   "3.5 km"
+  ],
+  [
+   "2.2",
+   "51 km WSW of Anchor Point, Alaska",
+   "2026-12-01 05:08:51 (UTC)",
+   "88.2 km"
+  ],
+  [
+   "3.1",
+   "76 km N of Tierras Nuevas Poniente, Puerto Rico",
+   "2026-12-01 05:06:49 (UTC)",
+   "24.8 km"
+  ],
+  [
+   "1.6",
+   "17 km ENE of Tilden, Texas",
+   "2026-12-01 05:05:57 (UTC)",
+   "7.9 km"
+  ],
+  [
+   "1.6",
+   "99 km E of McCarthy, Alaska",
+   "2026-12-01 05:02:49 (UTC)",
+   "9.7 km"
+  ],
+  [
+   "0.9",
+   "13 km ENE of Springdale, Utah",
+   "2026-12-01 04:51:05 (UTC)",
+   "19.1 km"
+  ],
+  [
+   "1.3",
+   "12 km NE of Milford, Utah",
+   "2026-12-01 04:43:50 (UTC)",
+   "3.6 km"
+  ],
+  [
+   "1.6",
+   "17 km SE of Silver Springs, Nevada",
+   "2026-12-01 04:39:34 (UTC)",
+   "8.8 km"
+  ],
+  [
+   "1.6",
+   "73 km WNW of Petersville, Alaska",
+   "2026-12-01 04:32:55 (UTC)",
+   "5.6 km"
+  ],
+  [
+   "1.1",
+   "6 km WNW of Cobb, CA",
+   "2026-12-01 04:28:42 (UTC)",
+   "2.6 km"
+  ],
+  [
+   "1.8",
+   "37 km ENE of Cordova, Alaska",
+   "2026-12-01 04:20:53 (UTC)",
+   "25.8 km"
+  ],
+  [
+   "0.9",
+   "11 km NW of The Geysers, CA",
+   "2026-12-01 04:10:47 (UTC)",
+   "1.2 km"
+  ],
+  [
+   "2.3",
+   "4 km E of Karluk, Alaska",
+   "2026-12-01 04:06:32 (UTC)",
+   "53.8 km"
+  ],
+  [
+   "1.8",
+   "40 km NW of Toyah, Texas",
+   "2026-12-01 04:01:50 (UTC)",
+   "6.6 km"
+  ],
+  [
+   "1.8",
+   "52 km SSE of Whites City, New Mexico",
+   "2026-12-01 03:55:42 (UTC)",
+   "7.3 km"
+  ],
+  [
+   "1.0",
+   "6 km WNW of Cobb, CA",
+   "2026-12-01 03:55:05 (UTC)",
+   "1.9 km"
+  ],
+  [
+   "1.8",
+   "18 km SE of Silver Springs, Nevada",
+   "2026-12-01 03:48:03 (UTC)",
+   "7.5 km"
+  ],
+  [
+   "0.7",
+   "11 km NW of The Geysers, CA",
+   "2026-12-01 03:45:30 (UTC)",
+   "1.4 km"
+  ],
+  [
+   "4.3",
+   "30 km ESE of Serdar, Turkmenistan",
+   "2026-12-01 03:34:15 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "0.6",
+   "8 km WNW of Cobb, CA",
+   "2026-12-01 03:30:12 (UTC)",
+   "1.9 km"
+  ],
+  [
+   "1.0",
+   "7 km WNW of Cobb, CA",
+   "2026-12-01 03:27:12 (UTC)",
+   "1.5 km"
+  ],
+  [
+   "1.8",
+   "17 km SE of Silver Springs, Nevada",
+   "2026-12-01 03:24:49 (UTC)",
+   "6.8 km"
+  ],
+  [
+   "1.1",
+   "5 km NW of The Geysers, CA",
+   "2026-12-01 03:23:51 (UTC)",
+   "2.8 km"
+  ],
+  [
+   "1.8",
+   "11 km NE of Pāhala, Hawaii",
+   "2026-12-01 03:16:14 (UTC)",
+   "27.7 km"
+  ],
+  [
+   "2.0",
+   "22 km SW of Tyonek, Alaska",
+   "2026-12-01 03:11:51 (UTC)",
+   "74.4 km"
+  ],
+  [
+   "0.7",
+   "11 km WNW of Cobb, CA",
+   "2026-12-01 03:06:40 (UTC)",
+   "1.5 km"
+  ],
+  [
+   "4.1",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-12-01 03:02:44 (UTC)",
+   "6.2 km"
+  ],
+  [
+   "0.7",
+   "6 km W of Cobb, CA",
+   "2026-12-01 03:01:39 (UTC)",
+   "2.7 km"
+  ],
+  [
+   "4.0",
+   "298 km ESE of Attu Station, Alaska",
+   "2026-12-01 03:01:26 (UTC)",
+   "9.3 km"
+  ],
+  [
+   "1.2",
+   "73 km ENE of Port Alsworth, Alaska",
+   "2026-12-01 02:59:50 (UTC)",
+   "16.6 km"
+  ],
+  [
+   "2.5",
+   "45 km W of Anchor Point, Alaska",
+   "2026-12-01 02:55:39 (UTC)",
+   "86.4 km"
+  ],
+  [
+   "2.0",
+   "5 km NW of Pinnacles, CA",
+   "2026-12-01 02:46:12 (UTC)",
+   "6.1 km"
+  ],
+  [
+   "1.9",
+   "7 km WSW of Hermosa Beach, CA",
+   "2026-12-01 02:43:59 (UTC)",
+   "12.7 km"
+  ],
+  [
+   "4.2",
+   "44 km W of Ollagüe, Chile",
+   "2026-12-01 02:42:02 (UTC)",
+   "125.5 km"
+  ],
+  [
+   "4.3",
+   "Kermadec Islands region",
+   "2026-12-01 02:38:58 (UTC)",
+   "245.7 km"
+  ],
+  [
+   "2.9",
+   "92 km NW of Elfin Cove, Alaska",
+   "2026-12-01 02:30:32 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "1.7",
+   "46 km S of Whites City, New Mexico",
+   "2026-12-01 02:18:56 (UTC)",
+   "4.3 km"
+  ],
+  [
+   "1.1",
+   "15 km SW of Olancha, CA",
+   "2026-12-01 02:16:58 (UTC)",
+   "8.2 km"
+  ],
+  [
+   "1.0",
+   "1 km NNE of The Geysers, CA",
+   "2026-12-01 02:15:54 (UTC)",
+   "0.8 km"
+  ],
+  [
+   "1.0",
+   "15 km SW of Olancha, CA",
+   "2026-12-01 02:12:32 (UTC)",
+   "3.5 km"
+  ],
+  [
+   "1.9",
+   "10 km ESE of Puebla, B.C., MX",
+   "2026-12-01 01:56:26 (UTC)",
+   "22.4 km"
+  ],
+  [
+   "0.7",
+   "8 km NW of The Geysers, CA",
+   "2026-12-01 01:50:02 (UTC)",
+   "1.6 km"
+  ],
+  [
+   "1.8",
+   "17 km ENE of Tilden, Texas",
+   "2026-12-01 01:40:48 (UTC)",
+   "7.2 km"
+  ],
+  [
+   "1.7",
+   "17 km SE of Silver Springs, Nevada",
+   "2026-12-01 01:35:55 (UTC)",
+   "7.7 km"
+  ],
+  [
+   "4.6",
+   "58 km NE of Camiña, Chile",
+   "2026-12-01 01:31:58 (UTC)",
+   "128.8 km"
+  ],
+  [
+   "1.6",
+   "85 km WNW of Karluk, Alaska",
+   "2026-12-01 01:25:44 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "1.6",
+   "62 km ENE of Pleasant Valley, Alaska",
+   "2026-12-01 01:18:46 (UTC)",
+   "12.1 km"
+  ],
+  [
+   "4.0",
+   "296 km ESE of Attu Station, Alaska",
+   "2026-12-01 01:12:40 (UTC)",
+   "10.2 km"
+  ],
+  [
+   "1.6",
+   "16 km NW of Bridgeport, California",
+   "2026-12-01 01:09:10 (UTC)",
+   "6.2 km"
+  ],
+  [
+   "1.5",
+   "14 km ENE of Fox, Alaska",
+   "2026-12-01 01:08:18 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "1.0",
+   "0 km NNW of The Geysers, CA",
+   "2026-12-01 00:57:43 (UTC)",
+   "1.0 km"
+  ],
+  [
+   "1.5",
+   "9 km NW of Pinnacles, CA",
+   "2026-12-01 00:34:39 (UTC)",
+   "6.5 km"
+  ],
+  [
+   "1.7",
+   "12 km SW of Jal, New Mexico",
+   "2026-12-01 00:31:21 (UTC)",
+   "6.4 km"
+  ],
+  [
+   "1.5",
+   "5 km NNW of Boron, CA",
+   "2026-12-01 00:16:59 (UTC)",
+   "-0.6 km"
+  ],
+  [
+   "1.8",
+   "Explosion  10 km SW of Vernonia, Oregon",
+   "2026-12-01 00:15:01 (UTC)",
+   "-0.5 km"
+  ],
+  [
+   "1.1",
+   "3 km N of The Geysers, CA",
+   "2026-12-01 00:14:09 (UTC)",
+   "2.3 km"
+  ],
+  [
+   "1.0",
+   "10 km WNW of Cobb, CA",
+   "2026-12-01 00:01:06 (UTC)",
+   "0.4 km"
+  ],
+  [
+   "1.6",
+   "12 km NE of Pāhala, Hawaii",
+   "2026-11-30 23:59:52 (UTC)",
+   "30.0 km"
+  ],
+  [
+   "4.2",
+   "275 km ESE of Attu Station, Alaska",
+   "2026-11-30 23:55:40 (UTC)",
+   "35.0 km"
+  ],
+  [
+   "0.7",
+   "7 km NW of The Geysers, CA",
+   "2026-11-30 23:51:16 (UTC)",
+   "2.5 km"
+  ],
+  [
+   "1.6",
+   "2 km SSE of Loma Linda, CA",
+   "2026-11-30 23:46:32 (UTC)",
+   "15.0 km"
+  ],
+  [
+   "4.4",
+   "268 km ESE of Attu Station, Alaska",
+   "2026-11-30 23:39:56 (UTC)",
+   "33.7 km"
+  ],
+  [
+   "4.9",
+   "121 km ESE of Pangai, Tonga",
+   "2026-11-30 23:29:37 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "2.0",
+   "68 km WNW of Petersville, Alaska",
+   "2026-11-30 23:21:50 (UTC)",
+   "17.4 km"
+  ],
+  [
+   "2.2",
+   "6 km SW of Port Hueneme, CA",
+   "2026-11-30 23:15:21 (UTC)",
+   "20.9 km"
+  ],
+  [
+   "0.6",
+   "21 km ESE of Anza, CA",
+   "2026-11-30 23:13:59 (UTC)",
+   "11.6 km"
+  ],
+  [
+   "1.6",
+   "17 km ENE of Tilden, Texas",
+   "2026-11-30 23:07:09 (UTC)",
+   "8.5 km"
+  ],
+  [
+   "1.3",
+   "Quarry Blast  7 km ENE of Drumright, Oklahoma",
+   "2026-11-30 23:05:44 (UTC)",
+   "0.0 km"
+  ],
+  [
+   "1.2",
+   "6 km N of Lake Henshaw, CA",
+   "2026-11-30 23:02:37 (UTC)",
+   "12.0 km"
+  ],
+  [
+   "1.3",
+   "2 km E of The Geysers, CA",
+   "2026-11-30 22:57:59 (UTC)",
+   "0.8 km"
+  ],
+  [
+   "0.8",
+   "8 km NW of The Geysers, CA",
+   "2026-11-30 22:46:42 (UTC)",
+   "1.8 km"
+  ],
+  [
+   "0.0",
+   "4 km NE of Ashford, Washington",
+   "2026-11-30 22:37:57 (UTC)",
+   "0.1 km"
+  ],
+  [
+   "2.6",
+   "23 km ESE of Eagle Village, Alaska",
+   "2026-11-30 22:32:44 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "0.4",
+   "6 km N of Lake Henshaw, CA",
+   "2026-11-30 22:17:17 (UTC)",
+   "11.1 km"
+  ],
+  [
+   "1.1",
+   "7 km NW of The Geysers, CA",
+   "2026-11-30 22:09:42 (UTC)",
+   "2.0 km"
+  ],
+  [
+   "1.1",
+   "7 km NW of The Geysers, CA",
+   "2026-11-30 22:05:15 (UTC)",
+   "2.7 km"
+  ],
+  [
+   "1.8",
+   "19 km SSE of Pāhala, Hawaii",
+   "2026-11-30 21:57:41 (UTC)",
+   "35.2 km"
+  ],
+  [
+   "2.0",
+   "2 km SW of Kenai, Alaska",
+   "2026-11-30 21:55:30 (UTC)",
+   "76.3 km"
+  ],
+  [
+   "3.8",
+   "13 km WSW of San Rafael del Yuma, Dominican Republic",
+   "2026-11-30 21:52:40 (UTC)",
+   "142.0 km"
+  ],
+  [
+   "5.0",
+   "South Sandwich Islands region",
+   "2026-11-30 21:52:37 (UTC)",
+   "123.0 km"
+  ],
+  [
+   "3.5",
+   "298 km ESE of Attu Station, Alaska",
+   "2026-11-30 21:46:29 (UTC)",
+   "10.6 km"
+  ],
+  [
+   "1.8",
+   "17 km ENE of Tilden, Texas",
+   "2026-12-01 01:40:48 (UTC)",
+   "7.2 km"
+  ],
+  [
+   "1.7",
+   "17 km SE of Silver Springs, Nevada",
+   "2026-12-01 01:35:55 (UTC)",
+   "7.7 km"
+  ],
+  [
+   "4.6",
+   "58 km NE of Camiña, Chile",
+   "2026-12-01 01:31:58 (UTC)",
+   "128.8 km"
+  ],
+  [
+   "1.6",
+   "85 km WNW of Karluk, Alaska",
+   "2026-12-01 01:25:44 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "1.6",
+   "62 km ENE of Pleasant Valley, Alaska",
+   "2026-12-01 01:18:46 (UTC)",
+   "12.1 km"
+  ],
+  [
+   "4.0",
+   "296 km ESE of Attu Station, Alaska",
+   "2026-12-01 01:12:40 (UTC)",
+   "10.2 km"
+  ],
+  [
+   "1.6",
+   "16 km NW of Bridgeport, California",
+   "2026-12-01 01:09:10 (UTC)",
+   "6.2 km"
+  ],
+  [
+   "1.5",
+   "14 km ENE of Fox, Alaska",
+   "2026-12-01 01:08:18 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "1.0",
+   "0 km NNW of The Geysers, CA",
+   "2026-12-01 00:57:43 (UTC)",
+   "1.0 km"
+  ],
+  [
+   "1.5",
+   "9 km NW of Pinnacles, CA",
+   "2026-12-01 00:34:39 (UTC)",
+   "6.5 km"
+  ],
+  [
+   "1.7",
+   "12 km SW of Jal, New Mexico",
+   "2026-12-01 00:31:21 (UTC)",
+   "6.4 km"
+  ],
+  [
+   "1.5",
+   "5 km NNW of Boron, CA",
+   "2026-12-01 00:16:59 (UTC)",
+   "-0.6 km"
+  ],
+  [
+   "1.8",
+   "Explosion  10 km SW of Vernonia, Oregon",
+   "2026-12-01 00:15:01 (UTC)",
+   "-0.5 km"
+  ],
+  [
+   "1.1",
+   "3 km N of The Geysers, CA",
+   "2026-12-01 00:14:09 (UTC)",
+   "2.3 km"
+  ],
+  [
+   "1.0",
+   "10 km WNW of Cobb, CA",
+   "2026-12-01 00:01:06 (UTC)",
+   "0.4 km"
+  ],
+  [
+   "1.6",
+   "12 km NE of Pāhala, Hawaii",
+   "2026-11-30 23:59:52 (UTC)",
+   "30.0 km"
+  ],
+  [
+   "4.2",
+   "275 km ESE of Attu Station, Alaska",
+   "2026-11-30 23:55:40 (UTC)",
+   "35.0 km"
+  ],
+  [
+   "0.7",
+   "7 km NW of The Geysers, CA",
+   "2026-11-30 23:51:16 (UTC)",
+   "2.5 km"
+  ],
+  [
+   "1.6",
+   "2 km SSE of Loma Linda, CA",
+   "2026-11-30 23:46:32 (UTC)",
+   "15.0 km"
+  ],
+  [
+   "4.4",
+   "268 km ESE of Attu Station, Alaska",
+   "2026-11-30 23:39:56 (UTC)",
+   "33.7 km"
+  ],
+  [
+   "4.9",
+   "121 km ESE of Pangai, Tonga",
+   "2026-11-30 23:29:37 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "2.0",
+   "68 km WNW of Petersville, Alaska",
+   "2026-11-30 23:21:50 (UTC)",
+   "17.4 km"
+  ],
+  [
+   "2.2",
+   "6 km SW of Port Hueneme, CA",
+   "2026-11-30 23:15:21 (UTC)",
+   "20.9 km"
+  ],
+  [
+   "0.6",
+   "21 km ESE of Anza, CA",
+   "2026-11-30 23:13:59 (UTC)",
+   "11.6 km"
+  ],
+  [
+   "1.6",
+   "17 km ENE of Tilden, Texas",
+   "2026-11-30 23:07:09 (UTC)",
+   "8.5 km"
+  ],
+  [
+   "1.3",
+   "Quarry Blast  7 km ENE of Drumright, Oklahoma",
+   "2026-11-30 23:05:44 (UTC)",
+   "0.0 km"
+  ],
+  [
+   "1.2",
+   "6 km N of Lake Henshaw, CA",
+   "2026-11-30 23:02:37 (UTC)",
+   "12.0 km"
+  ],
+  [
+   "1.3",
+   "2 km E of The Geysers, CA",
+   "2026-11-30 22:57:59 (UTC)",
+   "0.8 km"
+  ],
+  [
+   "0.8",
+   "8 km NW of The Geysers, CA",
+   "2026-11-30 22:46:42 (UTC)",
+   "1.8 km"
+  ],
+  [
+   "0.0",
+   "4 km NE of Ashford, Washington",
+   "2026-11-30 22:37:57 (UTC)",
+   "0.1 km"
+  ],
+  [
+   "2.6",
+   "23 km ESE of Eagle Village, Alaska",
+   "2026-11-30 22:32:44 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "0.4",
+   "6 km N of Lake Henshaw, CA",
+   "2026-11-30 22:17:17 (UTC)",
+   "11.1 km"
+  ],
+  [
+   "1.1",
+   "7 km NW of The Geysers, CA",
+   "2026-11-30 22:09:42 (UTC)",
+   "2.0 km"
+  ],
+  [
+   "1.1",
+   "7 km NW of The Geysers, CA",
+   "2026-11-30 22:05:15 (UTC)",
+   "2.7 km"
+  ],
+  [
+   "1.8",
+   "19 km SSE of Pāhala, Hawaii",
+   "2026-11-30 21:57:41 (UTC)",
+   "35.2 km"
+  ],
+  [
+   "2.0",
+   "2 km SW of Kenai, Alaska",
+   "2026-11-30 21:55:30 (UTC)",
+   "76.3 km"
+  ],
+  [
+   "3.8",
+   "13 km WSW of San Rafael del Yuma, Dominican Republic",
+   "2026-11-30 21:52:40 (UTC)",
+   "142.0 km"
+  ],
+  [
+   "5.0",
+   "South Sandwich Islands region",
+   "2026-11-30 21:52:37 (UTC)",
+   "123.0 km"
+  ],
+  [
+   "3.5",
+   "298 km ESE of Attu Station, Alaska",
+   "2026-11-30 21:46:29 (UTC)",
+   "10.6 km"
+  ],
+  [
+   "1.6",
+   "18 km W of Volcano, Hawaii",
+   "2026-11-30 21:45:25 (UTC)",
+   "0.6 km"
+  ],
+  [
+   "2.0",
+   "Explosion  10 km S of Princeton, Canada",
+   "2026-11-30 21:41:26 (UTC)",
+   "-0.4 km"
+  ],
+  [
+   "1.4",
+   "34 km WSW of Tatitlek, Alaska",
+   "2026-11-30 21:34:44 (UTC)",
+   "19.9 km"
+  ],
+  [
+   "0.7",
+   "8 km NW of The Geysers, CA",
+   "2026-11-30 21:33:30 (UTC)",
+   "1.3 km"
+  ],
+  [
+   "1.1",
+   "8 km E of Ridgecrest, CA",
+   "2026-11-30 21:10:59 (UTC)",
+   "8.2 km"
+  ],
+  [
+   "1.1",
+   "6 km NNW of The Geysers, CA",
+   "2026-11-30 21:10:02 (UTC)",
+   "1.1 km"
+  ],
+  [
+   "1.4",
+   "54 km NNE of Chickaloon, Alaska",
+   "2026-11-30 20:46:40 (UTC)",
+   "54.6 km"
+  ],
+  [
+   "0.8",
+   "Explosion  9 km E of Abbotsford, Canada",
+   "2026-11-30 20:37:38 (UTC)",
+   "-0.7 km"
+  ],
+  [
+   "1.6",
+   "17 km SE of Silver Springs, Nevada",
+   "2026-11-30 20:35:00 (UTC)",
+   "10.2 km"
+  ],
+  [
+   "4.3",
+   "278 km ESE of Attu Station, Alaska",
+   "2026-11-30 20:28:44 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "5.2",
+   "269 km ESE of Attu Station, Alaska",
+   "2026-11-30 20:24:18 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "2.1",
+   "89 km NNW of Aleneva, Alaska",
+   "2026-11-30 20:23:37 (UTC)",
+   "6.0 km"
+  ],
+  [
+   "1.5",
+   "7 km NW of The Geysers, CA",
+   "2026-11-30 20:22:37 (UTC)",
+   "2.8 km"
+  ],
+  [
+   "1.3",
+   "6 km WNW of Cobb, CA",
+   "2026-11-30 20:20:37 (UTC)",
+   "1.9 km"
+  ],
+  [
+   "4.3",
+   "299 km ESE of Attu Station, Alaska",
+   "2026-11-30 20:08:18 (UTC)",
+   "9.1 km"
+  ],
+  [
+   "4.1",
+   "292 km ESE of Attu Station, Alaska",
+   "2026-11-30 19:42:08 (UTC)",
+   "8.9 km"
+  ],
+  [
+   "4.2",
+   "284 km ESE of Attu Station, Alaska",
+   "2026-11-30 19:39:20 (UTC)",
+   "8.4 km"
+  ],
+  [
+   "1.7",
+   "77 km WNW of Yakutat, Alaska",
+   "2026-11-30 19:35:33 (UTC)",
+   "12.2 km"
+  ],
+  [
+   "0.8",
+   "7 km NW of The Geysers, CA",
+   "2026-11-30 19:32:54 (UTC)",
+   "3.5 km"
+  ],
+  [
+   "1.4",
+   "19 km N of Chickaloon, Alaska",
+   "2026-11-30 19:31:29 (UTC)",
+   "20.0 km"
+  ],
+  [
+   "2.1",
+   "24 km WNW of Petersville, Alaska",
+   "2026-11-30 19:26:17 (UTC)",
+   "85.4 km"
+  ],
+  [
+   "3.0",
+   "42 km S of Mākena, Hawaii",
+   "2026-11-30 19:21:47 (UTC)",
+   "46.8 km"
+  ],
+  [
+   "2.3",
+   "16 km SSW of Stella, Puerto Rico",
+   "2026-11-30 19:20:58 (UTC)",
+   "23.2 km"
+  ],
+  [
+   "4.7",
+   "273 km ESE of Attu Station, Alaska",
+   "2026-11-30 19:17:38 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.0",
+   "294 km ESE of Attu Station, Alaska",
+   "2026-11-30 19:14:50 (UTC)",
+   "5.9 km"
+  ],
+  [
+   "4.1",
+   "274 km ESE of Attu Station, Alaska",
+   "2026-11-30 19:12:27 (UTC)",
+   "1.5 km"
+  ],
+  [
+   "1.6",
+   "22 km SE of Chickaloon, Alaska",
+   "2026-11-30 18:57:34 (UTC)",
+   "13.0 km"
+  ],
+  [
+   "4.2",
+   "274 km ESE of Attu Station, Alaska",
+   "2026-11-30 18:33:50 (UTC)",
+   "0.6 km"
+  ],
+  [
+   "1.5",
+   "17 km SE of Silver Springs, Nevada",
+   "2026-11-30 18:19:00 (UTC)",
+   "8.2 km"
+  ],
+  [
+   "4.4",
+   "51 km SSE of Jurm, Afghanistan",
+   "2026-11-30 18:16:07 (UTC)",
+   "138.7 km"
+  ],
+  [
+   "2.0",
+   "17 km SE of Silver Springs, Nevada",
+   "2026-11-30 18:12:27 (UTC)",
+   "8.0 km"
+  ],
+  [
+   "1.6",
+   "18 km SE of Silver Springs, Nevada",
+   "2026-11-30 18:10:05 (UTC)",
+   "7.8 km"
+  ],
+  [
+   "1.6",
+   "15 km SE of Silver Springs, Nevada",
+   "2026-11-30 18:05:58 (UTC)",
+   "7.2 km"
+  ],
+  [
+   "1.5",
+   "61 km S of Glacier View, Alaska",
+   "2026-11-30 18:01:31 (UTC)",
+   "17.8 km"
+  ],
+  [
+   "4.4",
+   "18 km SE of Silver Springs, Nevada",
+   "2026-11-30 18:01:30 (UTC)",
+   "6.0 km"
+  ],
+  [
+   "1.8",
+   "7 km WSW of Manhattan Beach, CA",
+   "2026-11-30 17:59:11 (UTC)",
+   "13.7 km"
+  ],
+  [
+   "2.9",
+   "74 km WNW of Petersville, Alaska",
+   "2026-11-30 17:54:55 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "0.4",
+   "9 km W of Anza, CA",
+   "2026-11-30 17:53:32 (UTC)",
+   "6.9 km"
+  ],
+  [
+   "0.9",
+   "17 km ESE of Anza, CA",
+   "2026-11-30 17:43:00 (UTC)",
+   "11.8 km"
+  ],
+  [
+   "0.6",
+   "6 km N of Lake Henshaw, CA",
+   "2026-11-30 17:41:33 (UTC)",
+   "12.1 km"
+  ],
+  [
+   "2.9",
+   "98 km SE of Perryville, Alaska",
+   "2026-11-30 17:35:52 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "1.4",
+   "34 km WSW of Tatitlek, Alaska",
+   "2026-11-30 21:34:44 (UTC)",
+   "19.9 km"
+  ],
+  [
+   "0.7",
+   "8 km NW of The Geysers, CA",
+   "2026-11-30 21:33:30 (UTC)",
+   "1.3 km"
+  ],
+  [
+   "1.1",
+   "8 km E of Ridgecrest, CA",
+   "2026-11-30 21:10:59 (UTC)",
+   "8.2 km"
+  ],
+  [
+   "1.1",
+   "6 km NNW of The Geysers, CA",
+   "2026-11-30 21:10:02 (UTC)",
+   "1.1 km"
+  ],
+  [
+   "1.4",
+   "54 km NNE of Chickaloon, Alaska",
+   "2026-11-30 20:46:40 (UTC)",
+   "54.6 km"
+  ],
+  [
+   "0.8",
+   "Explosion  9 km E of Abbotsford, Canada",
+   "2026-11-30 20:37:38 (UTC)",
+   "-0.7 km"
+  ],
+  [
+   "1.6",
+   "17 km SE of Silver Springs, Nevada",
+   "2026-11-30 20:35:00 (UTC)",
+   "10.2 km"
+  ],
+  [
+   "4.3",
+   "278 km ESE of Attu Station, Alaska",
+   "2026-11-30 20:28:44 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "5.2",
+   "269 km ESE of Attu Station, Alaska",
+   "2026-11-30 20:24:18 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "2.1",
+   "89 km NNW of Aleneva, Alaska",
+   "2026-11-30 20:23:37 (UTC)",
+   "6.0 km"
+  ],
+  [
+   "1.5",
+   "7 km NW of The Geysers, CA",
+   "2026-11-30 20:22:37 (UTC)",
+   "2.8 km"
+  ],
+  [
+   "1.3",
+   "6 km WNW of Cobb, CA",
+   "2026-11-30 20:20:37 (UTC)",
+   "1.9 km"
+  ],
+  [
+   "4.3",
+   "299 km ESE of Attu Station, Alaska",
+   "2026-11-30 20:08:18 (UTC)",
+   "9.1 km"
+  ],
+  [
+   "4.1",
+   "292 km ESE of Attu Station, Alaska",
+   "2026-11-30 19:42:08 (UTC)",
+   "8.9 km"
+  ],
+  [
+   "4.2",
+   "284 km ESE of Attu Station, Alaska",
+   "2026-11-30 19:39:20 (UTC)",
+   "8.4 km"
+  ],
+  [
+   "1.7",
+   "77 km WNW of Yakutat, Alaska",
+   "2026-11-30 19:35:33 (UTC)",
+   "12.2 km"
+  ],
+  [
+   "0.8",
+   "7 km NW of The Geysers, CA",
+   "2026-11-30 19:32:54 (UTC)",
+   "3.5 km"
+  ],
+  [
+   "1.4",
+   "19 km N of Chickaloon, Alaska",
+   "2026-11-30 19:31:29 (UTC)",
+   "20.0 km"
+  ],
+  [
+   "2.1",
+   "24 km WNW of Petersville, Alaska",
+   "2026-11-30 19:26:17 (UTC)",
+   "85.4 km"
+  ],
+  [
+   "3.0",
+   "42 km S of Mākena, Hawaii",
+   "2026-11-30 19:21:47 (UTC)",
+   "46.8 km"
+  ],
+  [
+   "2.3",
+   "16 km SSW of Stella, Puerto Rico",
+   "2026-11-30 19:20:58 (UTC)",
+   "23.2 km"
+  ],
+  [
+   "4.7",
+   "273 km ESE of Attu Station, Alaska",
+   "2026-11-30 19:17:38 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.0",
+   "294 km ESE of Attu Station, Alaska",
+   "2026-11-30 19:14:50 (UTC)",
+   "5.9 km"
+  ],
+  [
+   "4.1",
+   "274 km ESE of Attu Station, Alaska",
+   "2026-11-30 19:12:27 (UTC)",
+   "1.5 km"
+  ],
+  [
+   "1.6",
+   "22 km SE of Chickaloon, Alaska",
+   "2026-11-30 18:57:34 (UTC)",
+   "13.0 km"
+  ],
+  [
+   "4.2",
+   "274 km ESE of Attu Station, Alaska",
+   "2026-11-30 18:33:50 (UTC)",
+   "0.6 km"
+  ],
+  [
+   "1.5",
+   "17 km SE of Silver Springs, Nevada",
+   "2026-11-30 18:19:00 (UTC)",
+   "8.2 km"
+  ],
+  [
+   "4.4",
+   "51 km SSE of Jurm, Afghanistan",
+   "2026-11-30 18:16:07 (UTC)",
+   "138.7 km"
+  ],
+  [
+   "2.0",
+   "17 km SE of Silver Springs, Nevada",
+   "2026-11-30 18:12:27 (UTC)",
+   "8.0 km"
+  ],
+  [
+   "1.6",
+   "18 km SE of Silver Springs, Nevada",
+   "2026-11-30 18:10:05 (UTC)",
+   "7.8 km"
+  ],
+  [
+   "1.6",
+   "15 km SE of Silver Springs, Nevada",
+   "2026-11-30 18:05:58 (UTC)",
+   "7.2 km"
+  ],
+  [
+   "1.5",
+   "61 km S of Glacier View, Alaska",
+   "2026-11-30 18:01:31 (UTC)",
+   "17.8 km"
+  ],
+  [
+   "4.4",
+   "18 km SE of Silver Springs, Nevada",
+   "2026-11-30 18:01:30 (UTC)",
+   "6.0 km"
+  ],
+  [
+   "1.8",
+   "7 km WSW of Manhattan Beach, CA",
+   "2026-11-30 17:59:11 (UTC)",
+   "13.7 km"
+  ],
+  [
+   "2.9",
+   "74 km WNW of Petersville, Alaska",
+   "2026-11-30 17:54:55 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "0.4",
+   "9 km W of Anza, CA",
+   "2026-11-30 17:53:32 (UTC)",
+   "6.9 km"
+  ],
+  [
+   "0.9",
+   "17 km ESE of Anza, CA",
+   "2026-11-30 17:43:00 (UTC)",
+   "11.8 km"
+  ],
+  [
+   "0.6",
+   "6 km N of Lake Henshaw, CA",
+   "2026-11-30 17:41:33 (UTC)",
+   "12.1 km"
+  ],
+  [
+   "2.9",
+   "98 km SE of Perryville, Alaska",
+   "2026-11-30 17:35:52 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "4.7",
+   "239 km SSE of Isangel, Vanuatu",
+   "2026-11-30 17:25:27 (UTC)",
+   "179.7 km"
+  ],
+  [
+   "0.9",
+   "44 km E of Knik River, Alaska",
+   "2026-11-30 17:25:08 (UTC)",
+   "24.0 km"
+  ],
+  [
+   "0.6",
+   "6 km N of Lake Henshaw, CA",
+   "2026-11-30 17:22:55 (UTC)",
+   "11.8 km"
+  ],
+  [
+   "0.5",
+   "6 km N of Lake Henshaw, CA",
+   "2026-11-30 17:12:19 (UTC)",
+   "11.8 km"
+  ],
+  [
+   "3.8",
+   "271 km ESE of Attu Station, Alaska",
+   "2026-11-30 16:51:49 (UTC)",
+   "4.9 km"
+  ],
+  [
+   "0.5",
+   "6 km N of Lake Henshaw, CA",
+   "2026-11-30 16:51:48 (UTC)",
+   "11.7 km"
+  ],
+  [
+   "1.5",
+   "4 km SSW of Pāhala, Hawaii",
+   "2026-11-30 16:45:33 (UTC)",
+   "31.6 km"
+  ],
+  [
+   "1.9",
+   "50 km SW of Rachel, Nevada",
+   "2026-11-30 16:38:56 (UTC)",
+   "6.1 km"
+  ],
+  [
+   "0.6",
+   "10 km WNW of The Geysers, CA",
+   "2026-11-30 16:36:13 (UTC)",
+   "1.8 km"
+  ],
+  [
+   "1.1",
+   "10 km WNW of The Geysers, CA",
+   "2026-11-30 16:35:59 (UTC)",
+   "1.5 km"
+  ],
+  [
+   "3.7",
+   "269 km ESE of Attu Station, Alaska",
+   "2026-11-30 16:27:52 (UTC)",
+   "3.9 km"
+  ],
+  [
+   "1.3",
+   "4 km SW of Anza, CA",
+   "2026-11-30 16:25:42 (UTC)",
+   "5.5 km"
+  ],
+  [
+   "0.8",
+   "8 km NW of The Geysers, CA",
+   "2026-11-30 16:24:29 (UTC)",
+   "1.7 km"
+  ],
+  [
+   "1.2",
+   "52 km NNE of Chitina, Alaska",
+   "2026-11-30 16:20:46 (UTC)",
+   "2.1 km"
+  ],
+  [
+   "1.7",
+   "10 km WSW of Manhattan Beach, CA",
+   "2026-11-30 16:20:09 (UTC)",
+   "12.5 km"
+  ],
+  [
+   "1.8",
+   "10 km NW of Pinnacles, CA",
+   "2026-11-30 16:20:05 (UTC)",
+   "6.6 km"
+  ],
+  [
+   "0.8",
+   "2 km NW of The Geysers, CA",
+   "2026-11-30 16:00:53 (UTC)",
+   "2.1 km"
+  ],
+  [
+   "1.5",
+   "9 km E of Pāhala, Hawaii",
+   "2026-11-30 15:59:29 (UTC)",
+   "30.4 km"
+  ],
+  [
+   "1.5",
+   "15 km SW of Olancha, CA",
+   "2026-11-30 15:59:19 (UTC)",
+   "8.7 km"
+  ],
+  [
+   "3.9",
+   "269 km ESE of Attu Station, Alaska",
+   "2026-11-30 15:59:06 (UTC)",
+   "6.5 km"
+  ],
+  [
+   "4.4",
+   "288 km ESE of Attu Station, Alaska",
+   "2026-11-30 15:57:17 (UTC)",
+   "6.1 km"
+  ],
+  [
+   "4.7",
+   "26 km WSW of Tiquisate, Guatemala",
+   "2026-11-30 15:50:25 (UTC)",
+   "83.9 km"
+  ],
+  [
+   "3.7",
+   "298 km ESE of Attu Station, Alaska",
+   "2026-11-30 15:46:04 (UTC)",
+   "9.5 km"
+  ],
+  [
+   "3.9",
+   "289 km ESE of Attu Station, Alaska",
+   "2026-11-30 15:45:04 (UTC)",
+   "13.2 km"
+  ],
+  [
+   "3.8",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 15:34:31 (UTC)",
+   "1.8 km"
+  ],
+  [
+   "4.5",
+   "287 km ESE of Attu Station, Alaska",
+   "2026-11-30 15:30:43 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "3.6",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 15:28:08 (UTC)",
+   "6.3 km"
+  ],
+  [
+   "4.3",
+   "283 km ESE of Attu Station, Alaska",
+   "2026-11-30 15:26:47 (UTC)",
+   "10.2 km"
+  ],
+  [
+   "0.2",
+   "9 km W of Anza, CA",
+   "2026-11-30 15:23:22 (UTC)",
+   "6.6 km"
+  ],
+  [
+   "4.1",
+   "284 km ESE of Attu Station, Alaska",
+   "2026-11-30 15:22:30 (UTC)",
+   "5.9 km"
+  ],
+  [
+   "0.9",
+   "9 km NW of The Geysers, CA",
+   "2026-11-30 15:21:00 (UTC)",
+   "2.2 km"
+  ],
+  [
+   "4.7",
+   "22 km NE of El Bolsón, Argentina",
+   "2026-11-30 15:16:41 (UTC)",
+   "211.7 km"
+  ],
+  [
+   "3.6",
+   "274 km ESE of Attu Station, Alaska",
+   "2026-11-30 15:07:00 (UTC)",
+   "3.6 km"
+  ],
+  [
+   "1.8",
+   "1 km SW of Pāhala, Hawaii",
+   "2026-11-30 15:01:46 (UTC)",
+   "32.8 km"
+  ],
+  [
+   "1.4",
+   "78 km W of Tyonek, Alaska",
+   "2026-11-30 15:00:30 (UTC)",
+   "97.1 km"
+  ],
+  [
+   "3.5",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 14:58:53 (UTC)",
+   "8.0 km"
+  ],
+  [
+   "3.6",
+   "287 km ESE of Attu Station, Alaska",
+   "2026-11-30 14:55:48 (UTC)",
+   "18.4 km"
+  ],
+  [
+   "3.5",
+   "297 km ESE of Attu Station, Alaska",
+   "2026-11-30 14:54:14 (UTC)",
+   "9.3 km"
+  ],
+  [
+   "1.7",
+   "6 km WSW of Manhattan Beach, CA",
+   "2026-11-30 14:52:20 (UTC)",
+   "10.7 km"
+  ],
+  [
+   "3.4",
+   "297 km ESE of Attu Station, Alaska",
+   "2026-11-30 14:52:15 (UTC)",
+   "4.3 km"
+  ],
+  [
+   "0.6",
+   "6 km N of Lake Henshaw, CA",
+   "2026-11-30 17:22:55 (UTC)",
+   "11.8 km"
+  ],
+  [
+   "0.5",
+   "6 km N of Lake Henshaw, CA",
+   "2026-11-30 17:12:19 (UTC)",
+   "11.8 km"
+  ],
+  [
+   "3.8",
+   "271 km ESE of Attu Station, Alaska",
+   "2026-11-30 16:51:49 (UTC)",
+   "4.9 km"
+  ],
+  [
+   "0.5",
+   "6 km N of Lake Henshaw, CA",
+   "2026-11-30 16:51:48 (UTC)",
+   "11.7 km"
+  ],
+  [
+   "1.5",
+   "4 km SSW of Pāhala, Hawaii",
+   "2026-11-30 16:45:33 (UTC)",
+   "31.6 km"
+  ],
+  [
+   "1.9",
+   "50 km SW of Rachel, Nevada",
+   "2026-11-30 16:38:56 (UTC)",
+   "6.1 km"
+  ],
+  [
+   "0.6",
+   "10 km WNW of The Geysers, CA",
+   "2026-11-30 16:36:13 (UTC)",
+   "1.8 km"
+  ],
+  [
+   "1.1",
+   "10 km WNW of The Geysers, CA",
+   "2026-11-30 16:35:59 (UTC)",
+   "1.5 km"
+  ],
+  [
+   "3.7",
+   "269 km ESE of Attu Station, Alaska",
+   "2026-11-30 16:27:52 (UTC)",
+   "3.9 km"
+  ],
+  [
+   "1.3",
+   "4 km SW of Anza, CA",
+   "2026-11-30 16:25:42 (UTC)",
+   "5.5 km"
+  ],
+  [
+   "0.8",
+   "8 km NW of The Geysers, CA",
+   "2026-11-30 16:24:29 (UTC)",
+   "1.7 km"
+  ],
+  [
+   "1.2",
+   "52 km NNE of Chitina, Alaska",
+   "2026-11-30 16:20:46 (UTC)",
+   "2.1 km"
+  ],
+  [
+   "1.7",
+   "10 km WSW of Manhattan Beach, CA",
+   "2026-11-30 16:20:09 (UTC)",
+   "12.5 km"
+  ],
+  [
+   "1.8",
+   "10 km NW of Pinnacles, CA",
+   "2026-11-30 16:20:05 (UTC)",
+   "6.6 km"
+  ],
+  [
+   "0.8",
+   "2 km NW of The Geysers, CA",
+   "2026-11-30 16:00:53 (UTC)",
+   "2.1 km"
+  ],
+  [
+   "1.5",
+   "9 km E of Pāhala, Hawaii",
+   "2026-11-30 15:59:29 (UTC)",
+   "30.4 km"
+  ],
+  [
+   "1.5",
+   "15 km SW of Olancha, CA",
+   "2026-11-30 15:59:19 (UTC)",
+   "8.7 km"
+  ],
+  [
+   "3.9",
+   "269 km ESE of Attu Station, Alaska",
+   "2026-11-30 15:59:06 (UTC)",
+   "6.5 km"
+  ],
+  [
+   "4.4",
+   "288 km ESE of Attu Station, Alaska",
+   "2026-11-30 15:57:17 (UTC)",
+   "6.1 km"
+  ],
+  [
+   "4.7",
+   "26 km WSW of Tiquisate, Guatemala",
+   "2026-11-30 15:50:25 (UTC)",
+   "83.9 km"
+  ],
+  [
+   "3.7",
+   "298 km ESE of Attu Station, Alaska",
+   "2026-11-30 15:46:04 (UTC)",
+   "9.5 km"
+  ],
+  [
+   "3.9",
+   "289 km ESE of Attu Station, Alaska",
+   "2026-11-30 15:45:04 (UTC)",
+   "13.2 km"
+  ],
+  [
+   "3.8",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 15:34:31 (UTC)",
+   "1.8 km"
+  ],
+  [
+   "4.5",
+   "287 km ESE of Attu Station, Alaska",
+   "2026-11-30 15:30:43 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "3.6",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 15:28:08 (UTC)",
+   "6.3 km"
+  ],
+  [
+   "4.3",
+   "283 km ESE of Attu Station, Alaska",
+   "2026-11-30 15:26:47 (UTC)",
+   "10.2 km"
+  ],
+  [
+   "0.2",
+   "9 km W of Anza, CA",
+   "2026-11-30 15:23:22 (UTC)",
+   "6.6 km"
+  ],
+  [
+   "4.1",
+   "284 km ESE of Attu Station, Alaska",
+   "2026-11-30 15:22:30 (UTC)",
+   "5.9 km"
+  ],
+  [
+   "0.9",
+   "9 km NW of The Geysers, CA",
+   "2026-11-30 15:21:00 (UTC)",
+   "2.2 km"
+  ],
+  [
+   "4.7",
+   "22 km NE of El Bolsón, Argentina",
+   "2026-11-30 15:16:41 (UTC)",
+   "211.7 km"
+  ],
+  [
+   "3.6",
+   "274 km ESE of Attu Station, Alaska",
+   "2026-11-30 15:07:00 (UTC)",
+   "3.6 km"
+  ],
+  [
+   "1.8",
+   "1 km SW of Pāhala, Hawaii",
+   "2026-11-30 15:01:46 (UTC)",
+   "32.8 km"
+  ],
+  [
+   "1.4",
+   "78 km W of Tyonek, Alaska",
+   "2026-11-30 15:00:30 (UTC)",
+   "97.1 km"
+  ],
+  [
+   "3.5",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 14:58:53 (UTC)",
+   "8.0 km"
+  ],
+  [
+   "3.6",
+   "287 km ESE of Attu Station, Alaska",
+   "2026-11-30 14:55:48 (UTC)",
+   "18.4 km"
+  ],
+  [
+   "3.5",
+   "297 km ESE of Attu Station, Alaska",
+   "2026-11-30 14:54:14 (UTC)",
+   "9.3 km"
+  ],
+  [
+   "1.7",
+   "6 km WSW of Manhattan Beach, CA",
+   "2026-11-30 14:52:20 (UTC)",
+   "10.7 km"
+  ],
+  [
+   "3.4",
+   "297 km ESE of Attu Station, Alaska",
+   "2026-11-30 14:52:15 (UTC)",
+   "4.3 km"
+  ],
+  [
+   "3.7",
+   "283 km ESE of Attu Station, Alaska",
+   "2026-11-30 14:43:35 (UTC)",
+   "3.5 km"
+  ],
+  [
+   "1.8",
+   "9 km N of Westmorland, CA",
+   "2026-11-30 14:41:35 (UTC)",
+   "7.5 km"
+  ],
+  [
+   "1.8",
+   "8 km WSW of Hermosa Beach, CA",
+   "2026-11-30 14:30:54 (UTC)",
+   "13.7 km"
+  ],
+  [
+   "3.0",
+   "58 km N of Cruz Bay, U.S. Virgin Islands",
+   "2026-11-30 14:23:21 (UTC)",
+   "11.3 km"
+  ],
+  [
+   "3.7",
+   "290 km ESE of Attu Station, Alaska",
+   "2026-11-30 14:22:14 (UTC)",
+   "2.5 km"
+  ],
+  [
+   "4.1",
+   "282 km ESE of Attu Station, Alaska",
+   "2026-11-30 14:21:08 (UTC)",
+   "6.9 km"
+  ],
+  [
+   "1.0",
+   "14 km ENE of Ridgecrest, CA",
+   "2026-11-30 14:17:39 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "3.6",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 14:17:05 (UTC)",
+   "7.4 km"
+  ],
+  [
+   "1.9",
+   "63 km W of Anchor Point, Alaska",
+   "2026-11-30 14:15:00 (UTC)",
+   "103.3 km"
+  ],
+  [
+   "1.6",
+   "2 km NW of Toms Place, CA",
+   "2026-11-30 14:11:14 (UTC)",
+   "8.8 km"
+  ],
+  [
+   "0.8",
+   "9 km ENE of Valle Vista, CA",
+   "2026-11-30 14:10:27 (UTC)",
+   "17.1 km"
+  ],
+  [
+   "3.5",
+   "286 km ESE of Attu Station, Alaska",
+   "2026-11-30 14:07:17 (UTC)",
+   "5.3 km"
+  ],
+  [
+   "1.2",
+   "8 km NW of The Geysers, CA",
+   "2026-11-30 14:07:14 (UTC)",
+   "1.6 km"
+  ],
+  [
+   "4.1",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 14:04:20 (UTC)",
+   "10.5 km"
+  ],
+  [
+   "3.7",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 14:03:30 (UTC)",
+   "6.1 km"
+  ],
+  [
+   "1.4",
+   "3 km N of Pāhala, Hawaii",
+   "2026-11-30 13:55:48 (UTC)",
+   "27.3 km"
+  ],
+  [
+   "2.5",
+   "20 km NNW of Goldsmith, Texas",
+   "2026-11-30 13:52:32 (UTC)",
+   "6.3 km"
+  ],
+  [
+   "2.6",
+   "42 km NE of Chase, Alaska",
+   "2026-11-30 13:51:06 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "1.3",
+   "35 km W of Salamatof, Alaska",
+   "2026-11-30 13:42:52 (UTC)",
+   "89.7 km"
+  ],
+  [
+   "1.1",
+   "15 km SW of Olancha, CA",
+   "2026-11-30 13:41:14 (UTC)",
+   "10.8 km"
+  ],
+  [
+   "1.1",
+   "15 km SW of Olancha, CA",
+   "2026-11-30 13:37:02 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "3.4",
+   "294 km ESE of Attu Station, Alaska",
+   "2026-11-30 13:36:58 (UTC)",
+   "8.6 km"
+  ],
+  [
+   "6.8",
+   "4 km ESE of Nueva Palestina, Mexico",
+   "2026-11-30 13:36:01 (UTC)",
+   "138.6 km"
+  ],
+  [
+   "3.3",
+   "294 km ESE of Attu Station, Alaska",
+   "2026-11-30 13:32:15 (UTC)",
+   "4.0 km"
+  ],
+  [
+   "3.6",
+   "295 km ESE of Attu Station, Alaska",
+   "2026-11-30 13:26:57 (UTC)",
+   "11.6 km"
+  ],
+  [
+   "3.5",
+   "292 km ESE of Attu Station, Alaska",
+   "2026-11-30 13:24:53 (UTC)",
+   "2.2 km"
+  ],
+  [
+   "4.5",
+   "273 km ESE of Attu Station, Alaska",
+   "2026-11-30 13:11:52 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "3.6",
+   "258 km ESE of Attu Station, Alaska",
+   "2026-11-30 13:10:50 (UTC)",
+   "5.2 km"
+  ],
+  [
+   "1.1",
+   "8 km ESE of Cloverdale, CA",
+   "2026-11-30 13:04:14 (UTC)",
+   "6.0 km"
+  ],
+  [
+   "5.0",
+   "275 km ESE of Attu Station, Alaska",
+   "2026-11-30 13:00:00 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "2.2",
+   "62 km SSW of Nanwalek, Alaska",
+   "2026-11-30 12:55:22 (UTC)",
+   "60.7 km"
+  ],
+  [
+   "2.1",
+   "7 km NNE of Little America, Wyoming",
+   "2026-11-30 12:54:49 (UTC)",
+   "-2.0 km"
+  ],
+  [
+   "5.2",
+   "261 km ESE of Attu Station, Alaska",
+   "2026-11-30 12:53:16 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "1.5",
+   "6 km W of Hermosa Beach, CA",
+   "2026-11-30 12:52:22 (UTC)",
+   "11.9 km"
+  ],
+  [
+   "3.5",
+   "299 km ESE of Attu Station, Alaska",
+   "2026-11-30 12:41:45 (UTC)",
+   "4.3 km"
+  ],
+  [
+   "2.5",
+   "1 km WNW of Hermosa Beach, CA",
+   "2026-11-30 12:37:33 (UTC)",
+   "11.0 km"
+  ],
+  [
+   "3.5",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 12:24:31 (UTC)",
+   "12.1 km"
+  ],
+  [
+   "3.2",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 12:22:39 (UTC)",
+   "14.7 km"
+  ],
+  [
+   "1.4",
+   "6 km NW of Garnet, CA",
+   "2026-11-30 12:21:16 (UTC)",
+   "13.3 km"
+  ],
+  [
+   "1.8",
+   "3 km NE of The Geysers, CA",
+   "2026-11-30 12:19:33 (UTC)",
+   "1.5 km"
+  ],
+  [
+   "0.6",
+   "4 km N of Beaumont, CA",
+   "2026-11-30 12:17:45 (UTC)",
+   "17.0 km"
+  ],
+  [
+   "3.0",
+   "58 km N of Cruz Bay, U.S. Virgin Islands",
+   "2026-11-30 14:23:21 (UTC)",
+   "11.3 km"
+  ],
+  [
+   "3.7",
+   "290 km ESE of Attu Station, Alaska",
+   "2026-11-30 14:22:14 (UTC)",
+   "2.5 km"
+  ],
+  [
+   "4.1",
+   "282 km ESE of Attu Station, Alaska",
+   "2026-11-30 14:21:08 (UTC)",
+   "6.9 km"
+  ],
+  [
+   "1.0",
+   "14 km ENE of Ridgecrest, CA",
+   "2026-11-30 14:17:39 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "3.6",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 14:17:05 (UTC)",
+   "7.4 km"
+  ],
+  [
+   "1.9",
+   "63 km W of Anchor Point, Alaska",
+   "2026-11-30 14:15:00 (UTC)",
+   "103.3 km"
+  ],
+  [
+   "1.6",
+   "2 km NW of Toms Place, CA",
+   "2026-11-30 14:11:14 (UTC)",
+   "8.8 km"
+  ],
+  [
+   "0.8",
+   "9 km ENE of Valle Vista, CA",
+   "2026-11-30 14:10:27 (UTC)",
+   "17.1 km"
+  ],
+  [
+   "3.5",
+   "286 km ESE of Attu Station, Alaska",
+   "2026-11-30 14:07:17 (UTC)",
+   "5.3 km"
+  ],
+  [
+   "1.2",
+   "8 km NW of The Geysers, CA",
+   "2026-11-30 14:07:14 (UTC)",
+   "1.6 km"
+  ],
+  [
+   "4.1",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 14:04:20 (UTC)",
+   "10.5 km"
+  ],
+  [
+   "3.7",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 14:03:30 (UTC)",
+   "6.1 km"
+  ],
+  [
+   "1.4",
+   "3 km N of Pāhala, Hawaii",
+   "2026-11-30 13:55:48 (UTC)",
+   "27.3 km"
+  ],
+  [
+   "2.5",
+   "20 km NNW of Goldsmith, Texas",
+   "2026-11-30 13:52:32 (UTC)",
+   "6.3 km"
+  ],
+  [
+   "2.6",
+   "42 km NE of Chase, Alaska",
+   "2026-11-30 13:51:06 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "1.3",
+   "35 km W of Salamatof, Alaska",
+   "2026-11-30 13:42:52 (UTC)",
+   "89.7 km"
+  ],
+  [
+   "1.1",
+   "15 km SW of Olancha, CA",
+   "2026-11-30 13:41:14 (UTC)",
+   "10.8 km"
+  ],
+  [
+   "1.1",
+   "15 km SW of Olancha, CA",
+   "2026-11-30 13:37:02 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "3.4",
+   "294 km ESE of Attu Station, Alaska",
+   "2026-11-30 13:36:58 (UTC)",
+   "8.6 km"
+  ],
+  [
+   "6.8",
+   "4 km ESE of Nueva Palestina, Mexico",
+   "2026-11-30 13:36:01 (UTC)",
+   "138.6 km"
+  ],
+  [
+   "3.3",
+   "294 km ESE of Attu Station, Alaska",
+   "2026-11-30 13:32:15 (UTC)",
+   "4.0 km"
+  ],
+  [
+   "3.6",
+   "295 km ESE of Attu Station, Alaska",
+   "2026-11-30 13:26:57 (UTC)",
+   "11.6 km"
+  ],
+  [
+   "3.5",
+   "292 km ESE of Attu Station, Alaska",
+   "2026-11-30 13:24:53 (UTC)",
+   "2.2 km"
+  ],
+  [
+   "4.5",
+   "273 km ESE of Attu Station, Alaska",
+   "2026-11-30 13:11:52 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "3.6",
+   "258 km ESE of Attu Station, Alaska",
+   "2026-11-30 13:10:50 (UTC)",
+   "5.2 km"
+  ],
+  [
+   "1.1",
+   "8 km ESE of Cloverdale, CA",
+   "2026-11-30 13:04:14 (UTC)",
+   "6.0 km"
+  ],
+  [
+   "5.0",
+   "275 km ESE of Attu Station, Alaska",
+   "2026-11-30 13:00:00 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "2.2",
+   "62 km SSW of Nanwalek, Alaska",
+   "2026-11-30 12:55:22 (UTC)",
+   "60.7 km"
+  ],
+  [
+   "2.1",
+   "7 km NNE of Little America, Wyoming",
+   "2026-11-30 12:54:49 (UTC)",
+   "-2.0 km"
+  ],
+  [
+   "5.2",
+   "261 km ESE of Attu Station, Alaska",
+   "2026-11-30 12:53:16 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "1.5",
+   "6 km W of Hermosa Beach, CA",
+   "2026-11-30 12:52:22 (UTC)",
+   "11.9 km"
+  ],
+  [
+   "3.5",
+   "299 km ESE of Attu Station, Alaska",
+   "2026-11-30 12:41:45 (UTC)",
+   "4.3 km"
+  ],
+  [
+   "2.5",
+   "1 km WNW of Hermosa Beach, CA",
+   "2026-11-30 12:37:33 (UTC)",
+   "11.0 km"
+  ],
+  [
+   "3.5",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 12:24:31 (UTC)",
+   "12.1 km"
+  ],
+  [
+   "3.2",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 12:22:39 (UTC)",
+   "14.7 km"
+  ],
+  [
+   "1.4",
+   "6 km NW of Garnet, CA",
+   "2026-11-30 12:21:16 (UTC)",
+   "13.3 km"
+  ],
+  [
+   "1.8",
+   "3 km NE of The Geysers, CA",
+   "2026-11-30 12:19:33 (UTC)",
+   "1.5 km"
+  ],
+  [
+   "0.6",
+   "4 km N of Beaumont, CA",
+   "2026-11-30 12:17:45 (UTC)",
+   "17.0 km"
+  ],
+  [
+   "1.6",
+   "6 km WSW of Hermosa Beach, CA",
+   "2026-11-30 12:14:52 (UTC)",
+   "13.5 km"
+  ],
+  [
+   "0.9",
+   "60 km E of Port Alsworth, Alaska",
+   "2026-11-30 12:09:17 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "0.9",
+   "37 km NNE of Amboy, Washington",
+   "2026-11-30 12:04:20 (UTC)",
+   "2.4 km"
+  ],
+  [
+   "0.4",
+   "9 km NW of The Geysers, CA",
+   "2026-11-30 12:00:07 (UTC)",
+   "0.9 km"
+  ],
+  [
+   "1.5",
+   "16 km WSW of Willow, Alaska",
+   "2026-11-30 11:56:35 (UTC)",
+   "54.0 km"
+  ],
+  [
+   "2.0",
+   "8 km NW of Pinnacles, CA",
+   "2026-11-30 11:53:52 (UTC)",
+   "8.3 km"
+  ],
+  [
+   "1.6",
+   "22 km NNE of San Ardo, CA",
+   "2026-11-30 11:51:12 (UTC)",
+   "2.2 km"
+  ],
+  [
+   "1.4",
+   "8 km WSW of Manhattan Beach, CA",
+   "2026-11-30 11:48:54 (UTC)",
+   "11.6 km"
+  ],
+  [
+   "0.6",
+   "4 km WSW of Anza, CA",
+   "2026-11-30 11:47:50 (UTC)",
+   "5.7 km"
+  ],
+  [
+   "1.5",
+   "104 km NW of Yakutat, Alaska",
+   "2026-11-30 11:46:45 (UTC)",
+   "19.3 km"
+  ],
+  [
+   "3.3",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 11:40:07 (UTC)",
+   "5.2 km"
+  ],
+  [
+   "1.8",
+   "7 km W of Cobb, CA",
+   "2026-11-30 11:39:50 (UTC)",
+   "1.6 km"
+  ],
+  [
+   "3.5",
+   "295 km ESE of Attu Station, Alaska",
+   "2026-11-30 11:37:48 (UTC)",
+   "9.4 km"
+  ],
+  [
+   "3.4",
+   "289 km ESE of Attu Station, Alaska",
+   "2026-11-30 11:34:18 (UTC)",
+   "6.3 km"
+  ],
+  [
+   "3.5",
+   "285 km ESE of Attu Station, Alaska",
+   "2026-11-30 11:30:45 (UTC)",
+   "14.3 km"
+  ],
+  [
+   "3.7",
+   "293 km ESE of Attu Station, Alaska",
+   "2026-11-30 11:25:59 (UTC)",
+   "8.8 km"
+  ],
+  [
+   "1.2",
+   "127 km WNW of Yakutat, Alaska",
+   "2026-11-30 11:23:13 (UTC)",
+   "15.9 km"
+  ],
+  [
+   "3.0",
+   "57 km N of Isabela, Puerto Rico",
+   "2026-11-30 11:01:37 (UTC)",
+   "10.4 km"
+  ],
+  [
+   "4.4",
+   "276 km ESE of Attu Station, Alaska",
+   "2026-11-30 10:51:43 (UTC)",
+   "16.0 km"
+  ],
+  [
+   "4.6",
+   "238 km ESE of Attu Station, Alaska",
+   "2026-11-30 10:47:55 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "0.3",
+   "6 km N of Lake Henshaw, CA",
+   "2026-11-30 10:46:47 (UTC)",
+   "10.4 km"
+  ],
+  [
+   "0.9",
+   "6 km N of Lake Henshaw, CA",
+   "2026-11-30 10:44:46 (UTC)",
+   "10.3 km"
+  ],
+  [
+   "1.4",
+   "5 km SW of Anza, CA",
+   "2026-11-30 10:42:44 (UTC)",
+   "5.5 km"
+  ],
+  [
+   "1.8",
+   "9 km WSW of Manhattan Beach, CA",
+   "2026-11-30 10:42:21 (UTC)",
+   "10.7 km"
+  ],
+  [
+   "3.6",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 10:36:29 (UTC)",
+   "13.5 km"
+  ],
+  [
+   "4.6",
+   "289 km ESE of Attu Station, Alaska",
+   "2026-11-30 10:34:31 (UTC)",
+   "9.3 km"
+  ],
+  [
+   "5.3",
+   "northern Mid-Atlantic Ridge",
+   "2026-11-30 10:33:59 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "5.0",
+   "63 km NNE of Isangel, Vanuatu",
+   "2026-11-30 10:32:20 (UTC)",
+   "294.8 km"
+  ],
+  [
+   "1.7",
+   "2 km WNW of Hermosa Beach, CA",
+   "2026-11-30 10:32:13 (UTC)",
+   "10.9 km"
+  ],
+  [
+   "1.3",
+   "4 km S of Bernie, Missouri",
+   "2026-11-30 10:31:36 (UTC)",
+   "8.8 km"
+  ],
+  [
+   "3.7",
+   "274 km ESE of Attu Station, Alaska",
+   "2026-11-30 10:28:27 (UTC)",
+   "2.6 km"
+  ],
+  [
+   "1.6",
+   "16 km SW of Anchorage, Alaska",
+   "2026-11-30 10:24:51 (UTC)",
+   "14.5 km"
+  ],
+  [
+   "3.9",
+   "291 km ESE of Attu Station, Alaska",
+   "2026-11-30 10:21:08 (UTC)",
+   "8.3 km"
+  ],
+  [
+   "3.5",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 10:14:08 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "0.4",
+   "4 km WSW of Anza, CA",
+   "2026-11-30 10:13:52 (UTC)",
+   "5.7 km"
+  ],
+  [
+   "1.6",
+   "2 km NW of Hermosa Beach, CA",
+   "2026-11-30 10:10:50 (UTC)",
+   "11.3 km"
+  ],
+  [
+   "1.7",
+   "2 km SSW of Manhattan Beach, CA",
+   "2026-11-30 10:10:16 (UTC)",
+   "10.9 km"
+  ],
+  [
+   "1.5",
+   "2 km SSW of Manhattan Beach, CA",
+   "2026-11-30 10:02:14 (UTC)",
+   "11.7 km"
+  ],
+  [
+   "1.4",
+   "1 km NW of Hermosa Beach, CA",
+   "2026-11-30 09:57:35 (UTC)",
+   "11.8 km"
+  ],
+  [
+   "4.0",
+   "286 km ESE of Attu Station, Alaska",
+   "2026-11-30 09:57:15 (UTC)",
+   "16.3 km"
+  ],
+  [
+   "1.6",
+   "2 km NW of Hermosa Beach, CA",
+   "2026-11-30 09:56:36 (UTC)",
+   "11.2 km"
+  ],
+  [
+   "0.4",
+   "9 km NW of The Geysers, CA",
+   "2026-11-30 12:00:07 (UTC)",
+   "0.9 km"
+  ],
+  [
+   "1.5",
+   "16 km WSW of Willow, Alaska",
+   "2026-11-30 11:56:35 (UTC)",
+   "54.0 km"
+  ],
+  [
+   "2.0",
+   "8 km NW of Pinnacles, CA",
+   "2026-11-30 11:53:52 (UTC)",
+   "8.3 km"
+  ],
+  [
+   "1.6",
+   "22 km NNE of San Ardo, CA",
+   "2026-11-30 11:51:12 (UTC)",
+   "2.2 km"
+  ],
+  [
+   "1.4",
+   "8 km WSW of Manhattan Beach, CA",
+   "2026-11-30 11:48:54 (UTC)",
+   "11.6 km"
+  ],
+  [
+   "0.6",
+   "4 km WSW of Anza, CA",
+   "2026-11-30 11:47:50 (UTC)",
+   "5.7 km"
+  ],
+  [
+   "1.5",
+   "104 km NW of Yakutat, Alaska",
+   "2026-11-30 11:46:45 (UTC)",
+   "19.3 km"
+  ],
+  [
+   "3.3",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 11:40:07 (UTC)",
+   "5.2 km"
+  ],
+  [
+   "1.8",
+   "7 km W of Cobb, CA",
+   "2026-11-30 11:39:50 (UTC)",
+   "1.6 km"
+  ],
+  [
+   "3.5",
+   "295 km ESE of Attu Station, Alaska",
+   "2026-11-30 11:37:48 (UTC)",
+   "9.4 km"
+  ],
+  [
+   "3.4",
+   "289 km ESE of Attu Station, Alaska",
+   "2026-11-30 11:34:18 (UTC)",
+   "6.3 km"
+  ],
+  [
+   "3.5",
+   "285 km ESE of Attu Station, Alaska",
+   "2026-11-30 11:30:45 (UTC)",
+   "14.3 km"
+  ],
+  [
+   "3.7",
+   "293 km ESE of Attu Station, Alaska",
+   "2026-11-30 11:25:59 (UTC)",
+   "8.8 km"
+  ],
+  [
+   "1.2",
+   "127 km WNW of Yakutat, Alaska",
+   "2026-11-30 11:23:13 (UTC)",
+   "15.9 km"
+  ],
+  [
+   "3.0",
+   "57 km N of Isabela, Puerto Rico",
+   "2026-11-30 11:01:37 (UTC)",
+   "10.4 km"
+  ],
+  [
+   "4.4",
+   "276 km ESE of Attu Station, Alaska",
+   "2026-11-30 10:51:43 (UTC)",
+   "16.0 km"
+  ],
+  [
+   "4.6",
+   "238 km ESE of Attu Station, Alaska",
+   "2026-11-30 10:47:55 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "0.3",
+   "6 km N of Lake Henshaw, CA",
+   "2026-11-30 10:46:47 (UTC)",
+   "10.4 km"
+  ],
+  [
+   "0.9",
+   "6 km N of Lake Henshaw, CA",
+   "2026-11-30 10:44:46 (UTC)",
+   "10.3 km"
+  ],
+  [
+   "1.4",
+   "5 km SW of Anza, CA",
+   "2026-11-30 10:42:44 (UTC)",
+   "5.5 km"
+  ],
+  [
+   "1.8",
+   "9 km WSW of Manhattan Beach, CA",
+   "2026-11-30 10:42:21 (UTC)",
+   "10.7 km"
+  ],
+  [
+   "3.6",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 10:36:29 (UTC)",
+   "13.5 km"
+  ],
+  [
+   "4.6",
+   "289 km ESE of Attu Station, Alaska",
+   "2026-11-30 10:34:31 (UTC)",
+   "9.3 km"
+  ],
+  [
+   "5.3",
+   "northern Mid-Atlantic Ridge",
+   "2026-11-30 10:33:59 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "5.0",
+   "63 km NNE of Isangel, Vanuatu",
+   "2026-11-30 10:32:20 (UTC)",
+   "294.8 km"
+  ],
+  [
+   "1.7",
+   "2 km WNW of Hermosa Beach, CA",
+   "2026-11-30 10:32:13 (UTC)",
+   "10.9 km"
+  ],
+  [
+   "1.3",
+   "4 km S of Bernie, Missouri",
+   "2026-11-30 10:31:36 (UTC)",
+   "8.8 km"
+  ],
+  [
+   "3.7",
+   "274 km ESE of Attu Station, Alaska",
+   "2026-11-30 10:28:27 (UTC)",
+   "2.6 km"
+  ],
+  [
+   "1.6",
+   "16 km SW of Anchorage, Alaska",
+   "2026-11-30 10:24:51 (UTC)",
+   "14.5 km"
+  ],
+  [
+   "3.9",
+   "291 km ESE of Attu Station, Alaska",
+   "2026-11-30 10:21:08 (UTC)",
+   "8.3 km"
+  ],
+  [
+   "3.5",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 10:14:08 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "0.4",
+   "4 km WSW of Anza, CA",
+   "2026-11-30 10:13:52 (UTC)",
+   "5.7 km"
+  ],
+  [
+   "1.6",
+   "2 km NW of Hermosa Beach, CA",
+   "2026-11-30 10:10:50 (UTC)",
+   "11.3 km"
+  ],
+  [
+   "1.7",
+   "2 km SSW of Manhattan Beach, CA",
+   "2026-11-30 10:10:16 (UTC)",
+   "10.9 km"
+  ],
+  [
+   "1.5",
+   "2 km SSW of Manhattan Beach, CA",
+   "2026-11-30 10:02:14 (UTC)",
+   "11.7 km"
+  ],
+  [
+   "1.4",
+   "1 km NW of Hermosa Beach, CA",
+   "2026-11-30 09:57:35 (UTC)",
+   "11.8 km"
+  ],
+  [
+   "4.0",
+   "286 km ESE of Attu Station, Alaska",
+   "2026-11-30 09:57:15 (UTC)",
+   "16.3 km"
+  ],
+  [
+   "1.6",
+   "2 km NW of Hermosa Beach, CA",
+   "2026-11-30 09:56:36 (UTC)",
+   "11.2 km"
+  ],
+  [
+   "1.8",
+   "8 km WSW of Manhattan Beach, CA",
+   "2026-11-30 09:52:21 (UTC)",
+   "10.8 km"
+  ],
+  [
+   "1.5",
+   "1 km ENE of Hermosa Beach, CA",
+   "2026-11-30 09:52:15 (UTC)",
+   "14.7 km"
+  ],
+  [
+   "2.0",
+   "59 km S of Whites City, New Mexico",
+   "2026-11-30 09:48:46 (UTC)",
+   "2.9 km"
+  ],
+  [
+   "1.4",
+   "7 km ESE of Home Gardens, CA",
+   "2026-11-30 09:46:57 (UTC)",
+   "14.4 km"
+  ],
+  [
+   "1.9",
+   "6 km WNW of The Geysers, CA",
+   "2026-11-30 09:41:36 (UTC)",
+   "2.8 km"
+  ],
+  [
+   "4.3",
+   "278 km ESE of Attu Station, Alaska",
+   "2026-11-30 09:41:05 (UTC)",
+   "13.3 km"
+  ],
+  [
+   "3.8",
+   "289 km ESE of Attu Station, Alaska",
+   "2026-11-30 09:36:09 (UTC)",
+   "8.6 km"
+  ],
+  [
+   "1.6",
+   "14 km NE of Milford, Utah",
+   "2026-11-30 09:29:45 (UTC)",
+   "1.7 km"
+  ],
+  [
+   "2.0",
+   "15 km SSE of Tres Pinos, CA",
+   "2026-11-30 09:28:15 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "3.9",
+   "279 km ESE of Attu Station, Alaska",
+   "2026-11-30 09:26:09 (UTC)",
+   "6.4 km"
+  ],
+  [
+   "3.2",
+   "113 km SE of Akhiok, Alaska",
+   "2026-11-30 09:16:52 (UTC)",
+   "35.4 km"
+  ],
+  [
+   "0.6",
+   "66 km ENE of Pedro Bay, Alaska",
+   "2026-11-30 09:16:52 (UTC)",
+   "21.0 km"
+  ],
+  [
+   "3.6",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 09:16:16 (UTC)",
+   "3.4 km"
+  ],
+  [
+   "2.0",
+   "26 km ENE of Whittier, Alaska",
+   "2026-11-30 09:15:00 (UTC)",
+   "11.4 km"
+  ],
+  [
+   "0.3",
+   "9 km ENE of West Yellowstone, Montana",
+   "2026-11-30 09:14:06 (UTC)",
+   "6.4 km"
+  ],
+  [
+   "1.2",
+   "59 km N of Karluk, Alaska",
+   "2026-11-30 09:06:03 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "3.9",
+   "278 km ESE of Attu Station, Alaska",
+   "2026-11-30 09:04:41 (UTC)",
+   "1.0 km"
+  ],
+  [
+   "0.0",
+   "5 km W of Hebgen Lake Estates, Montana",
+   "2026-11-30 09:02:09 (UTC)",
+   "2.1 km"
+  ],
+  [
+   "3.1",
+   "18 km NNW of Charlotte Amalie, U.S. Virgin Islands",
+   "2026-11-30 08:54:25 (UTC)",
+   "29.4 km"
+  ],
+  [
+   "1.6",
+   "6 km WNW of The Geysers, CA",
+   "2026-11-30 08:52:39 (UTC)",
+   "2.8 km"
+  ],
+  [
+   "0.2",
+   "1 km NNW of The Geysers, CA",
+   "2026-11-30 08:48:54 (UTC)",
+   "3.2 km"
+  ],
+  [
+   "1.6",
+   "6 km WSW of Hermosa Beach, CA",
+   "2026-11-30 08:42:43 (UTC)",
+   "11.5 km"
+  ],
+  [
+   "1.8",
+   "14 km NE of Milford, Utah",
+   "2026-11-30 08:41:45 (UTC)",
+   "1.2 km"
+  ],
+  [
+   "3.6",
+   "298 km ESE of Attu Station, Alaska",
+   "2026-11-30 08:39:19 (UTC)",
+   "6.1 km"
+  ],
+  [
+   "0.8",
+   "5 km SSW of Redlands, CA",
+   "2026-11-30 08:36:49 (UTC)",
+   "3.7 km"
+  ],
+  [
+   "3.5",
+   "272 km ESE of Attu Station, Alaska",
+   "2026-11-30 08:32:12 (UTC)",
+   "7.3 km"
+  ],
+  [
+   "2.8",
+   "41 km N of Suárez, Puerto Rico",
+   "2026-11-30 08:25:07 (UTC)",
+   "24.9 km"
+  ],
+  [
+   "4.2",
+   "295 km ESE of Attu Station, Alaska",
+   "2026-11-30 08:23:14 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "0.5",
+   "13 km ESE of Idyllwild, CA",
+   "2026-11-30 08:19:28 (UTC)",
+   "11.8 km"
+  ],
+  [
+   "3.7",
+   "296 km ESE of Attu Station, Alaska",
+   "2026-11-30 08:14:16 (UTC)",
+   "8.6 km"
+  ],
+  [
+   "3.7",
+   "283 km ESE of Attu Station, Alaska",
+   "2026-11-30 08:13:00 (UTC)",
+   "11.2 km"
+  ],
+  [
+   "1.4",
+   "5 km WSW of Manhattan Beach, CA",
+   "2026-11-30 08:12:42 (UTC)",
+   "13.4 km"
+  ],
+  [
+   "0.9",
+   "94 km N of Karluk, Alaska",
+   "2026-11-30 07:59:34 (UTC)",
+   "2.3 km"
+  ],
+  [
+   "4.0",
+   "294 km ESE of Attu Station, Alaska",
+   "2026-11-30 07:54:24 (UTC)",
+   "1.9 km"
+  ],
+  [
+   "3.6",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 07:50:26 (UTC)",
+   "6.5 km"
+  ],
+  [
+   "4.6",
+   "64 km NNW of Arthurs Point, New Zealand",
+   "2026-11-30 07:49:00 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.6",
+   "274 km ESE of Attu Station, Alaska",
+   "2026-11-30 07:45:42 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.2",
+   "70 km NNW of Arthurs Point, New Zealand",
+   "2026-11-30 07:45:34 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.0",
+   "60 km NNW of Arthurs Point, New Zealand",
+   "2026-11-30 07:44:35 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.3",
+   "270 km ESE of Attu Station, Alaska",
+   "2026-11-30 07:40:24 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "3.8",
+   "283 km ESE of Attu Station, Alaska",
+   "2026-11-30 07:38:31 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "1.4",
+   "7 km ESE of Home Gardens, CA",
+   "2026-11-30 09:46:57 (UTC)",
+   "14.4 km"
+  ],
+  [
+   "1.9",
+   "6 km WNW of The Geysers, CA",
+   "2026-11-30 09:41:36 (UTC)",
+   "2.8 km"
+  ],
+  [
+   "4.3",
+   "278 km ESE of Attu Station, Alaska",
+   "2026-11-30 09:41:05 (UTC)",
+   "13.3 km"
+  ],
+  [
+   "3.8",
+   "289 km ESE of Attu Station, Alaska",
+   "2026-11-30 09:36:09 (UTC)",
+   "8.6 km"
+  ],
+  [
+   "1.6",
+   "14 km NE of Milford, Utah",
+   "2026-11-30 09:29:45 (UTC)",
+   "1.7 km"
+  ],
+  [
+   "2.0",
+   "15 km SSE of Tres Pinos, CA",
+   "2026-11-30 09:28:15 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "3.9",
+   "279 km ESE of Attu Station, Alaska",
+   "2026-11-30 09:26:09 (UTC)",
+   "6.4 km"
+  ],
+  [
+   "3.2",
+   "113 km SE of Akhiok, Alaska",
+   "2026-11-30 09:16:52 (UTC)",
+   "35.4 km"
+  ],
+  [
+   "0.6",
+   "66 km ENE of Pedro Bay, Alaska",
+   "2026-11-30 09:16:52 (UTC)",
+   "21.0 km"
+  ],
+  [
+   "3.6",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 09:16:16 (UTC)",
+   "3.4 km"
+  ],
+  [
+   "2.0",
+   "26 km ENE of Whittier, Alaska",
+   "2026-11-30 09:15:00 (UTC)",
+   "11.4 km"
+  ],
+  [
+   "0.3",
+   "9 km ENE of West Yellowstone, Montana",
+   "2026-11-30 09:14:06 (UTC)",
+   "6.4 km"
+  ],
+  [
+   "1.2",
+   "59 km N of Karluk, Alaska",
+   "2026-11-30 09:06:03 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "3.9",
+   "278 km ESE of Attu Station, Alaska",
+   "2026-11-30 09:04:41 (UTC)",
+   "1.0 km"
+  ],
+  [
+   "0.0",
+   "5 km W of Hebgen Lake Estates, Montana",
+   "2026-11-30 09:02:09 (UTC)",
+   "2.1 km"
+  ],
+  [
+   "3.1",
+   "18 km NNW of Charlotte Amalie, U.S. Virgin Islands",
+   "2026-11-30 08:54:25 (UTC)",
+   "29.4 km"
+  ],
+  [
+   "1.6",
+   "6 km WNW of The Geysers, CA",
+   "2026-11-30 08:52:39 (UTC)",
+   "2.8 km"
+  ],
+  [
+   "0.2",
+   "1 km NNW of The Geysers, CA",
+   "2026-11-30 08:48:54 (UTC)",
+   "3.2 km"
+  ],
+  [
+   "1.6",
+   "6 km WSW of Hermosa Beach, CA",
+   "2026-11-30 08:42:43 (UTC)",
+   "11.5 km"
+  ],
+  [
+   "1.8",
+   "14 km NE of Milford, Utah",
+   "2026-11-30 08:41:45 (UTC)",
+   "1.2 km"
+  ],
+  [
+   "3.6",
+   "298 km ESE of Attu Station, Alaska",
+   "2026-11-30 08:39:19 (UTC)",
+   "6.1 km"
+  ],
+  [
+   "0.8",
+   "5 km SSW of Redlands, CA",
+   "2026-11-30 08:36:49 (UTC)",
+   "3.7 km"
+  ],
+  [
+   "3.5",
+   "272 km ESE of Attu Station, Alaska",
+   "2026-11-30 08:32:12 (UTC)",
+   "7.3 km"
+  ],
+  [
+   "2.8",
+   "41 km N of Suárez, Puerto Rico",
+   "2026-11-30 08:25:07 (UTC)",
+   "24.9 km"
+  ],
+  [
+   "4.2",
+   "295 km ESE of Attu Station, Alaska",
+   "2026-11-30 08:23:14 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "0.5",
+   "13 km ESE of Idyllwild, CA",
+   "2026-11-30 08:19:28 (UTC)",
+   "11.8 km"
+  ],
+  [
+   "3.7",
+   "296 km ESE of Attu Station, Alaska",
+   "2026-11-30 08:14:16 (UTC)",
+   "8.6 km"
+  ],
+  [
+   "3.7",
+   "283 km ESE of Attu Station, Alaska",
+   "2026-11-30 08:13:00 (UTC)",
+   "11.2 km"
+  ],
+  [
+   "1.4",
+   "5 km WSW of Manhattan Beach, CA",
+   "2026-11-30 08:12:42 (UTC)",
+   "13.4 km"
+  ],
+  [
+   "0.9",
+   "94 km N of Karluk, Alaska",
+   "2026-11-30 07:59:34 (UTC)",
+   "2.3 km"
+  ],
+  [
+   "4.0",
+   "294 km ESE of Attu Station, Alaska",
+   "2026-11-30 07:54:24 (UTC)",
+   "1.9 km"
+  ],
+  [
+   "3.6",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 07:50:26 (UTC)",
+   "6.5 km"
+  ],
+  [
+   "4.6",
+   "64 km NNW of Arthurs Point, New Zealand",
+   "2026-11-30 07:49:00 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.6",
+   "274 km ESE of Attu Station, Alaska",
+   "2026-11-30 07:45:42 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.2",
+   "70 km NNW of Arthurs Point, New Zealand",
+   "2026-11-30 07:45:34 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.0",
+   "60 km NNW of Arthurs Point, New Zealand",
+   "2026-11-30 07:44:35 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.3",
+   "270 km ESE of Attu Station, Alaska",
+   "2026-11-30 07:40:24 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "3.8",
+   "283 km ESE of Attu Station, Alaska",
+   "2026-11-30 07:38:31 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "3.9",
+   "289 km ESE of Attu Station, Alaska",
+   "2026-11-30 07:36:15 (UTC)",
+   "4.9 km"
+  ],
+  [
+   "3.7",
+   "286 km ESE of Attu Station, Alaska",
+   "2026-11-30 07:31:08 (UTC)",
+   "5.6 km"
+  ],
+  [
+   "3.3",
+   "16 km SE of Akhiok, Alaska",
+   "2026-11-30 07:22:01 (UTC)",
+   "32.1 km"
+  ],
+  [
+   "3.6",
+   "112 km SE of Akhiok, Alaska",
+   "2026-11-30 07:19:20 (UTC)",
+   "29.1 km"
+  ],
+  [
+   "3.1",
+   "103 km SE of Akhiok, Alaska",
+   "2026-11-30 07:18:43 (UTC)",
+   "32.5 km"
+  ],
+  [
+   "4.2",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 07:14:43 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "5.2",
+   "Kermadec Islands region",
+   "2026-11-30 07:12:25 (UTC)",
+   "93.4 km"
+  ],
+  [
+   "4.3",
+   "274 km ESE of Attu Station, Alaska",
+   "2026-11-30 07:08:26 (UTC)",
+   "10.5 km"
+  ],
+  [
+   "4.5",
+   "276 km ESE of Attu Station, Alaska",
+   "2026-11-30 07:07:25 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "2.3",
+   "2 km S of Hermitage, Tennessee",
+   "2026-11-30 07:05:17 (UTC)",
+   "8.3 km"
+  ],
+  [
+   "4.9",
+   "296 km ESE of Attu Station, Alaska",
+   "2026-11-30 07:04:42 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "1.6",
+   "59 km S of Whites City, New Mexico",
+   "2026-11-30 07:01:12 (UTC)",
+   "6.4 km"
+  ],
+  [
+   "1.0",
+   "18 km WSW of Ocotillo Wells, CA",
+   "2026-11-30 06:59:34 (UTC)",
+   "11.9 km"
+  ],
+  [
+   "4.4",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 06:55:31 (UTC)",
+   "8.8 km"
+  ],
+  [
+   "5.4",
+   "287 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:52:54 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "1.1",
+   "5 km NW of The Geysers, CA",
+   "2026-11-30 06:51:57 (UTC)",
+   "2.7 km"
+  ],
+  [
+   "1.1",
+   "5 km NW of The Geysers, CA",
+   "2026-11-30 06:47:48 (UTC)",
+   "3.0 km"
+  ],
+  [
+   "1.1",
+   "85 km NNW of Karluk, Alaska",
+   "2026-11-30 06:45:52 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "4.2",
+   "251 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:44:38 (UTC)",
+   "2.5 km"
+  ],
+  [
+   "3.6",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 06:41:43 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.4",
+   "280 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:37:29 (UTC)",
+   "8.8 km"
+  ],
+  [
+   "1.1",
+   "93 km N of Karluk, Alaska",
+   "2026-11-30 06:30:46 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "1.1",
+   "6 km E of Topanga, CA",
+   "2026-11-30 06:25:17 (UTC)",
+   "8.6 km"
+  ],
+  [
+   "4.9",
+   "283 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:25:01 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.3",
+   "283 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:21:43 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.2",
+   "270 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:16:42 (UTC)",
+   "3.6 km"
+  ],
+  [
+   "4.0",
+   "298 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:14:39 (UTC)",
+   "12.0 km"
+  ],
+  [
+   "2.0",
+   "15 km SE of Lake Pillsbury, CA",
+   "2026-11-30 06:13:18 (UTC)",
+   "3.6 km"
+  ],
+  [
+   "4.1",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 06:10:03 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "0.8",
+   "5 km NW of The Geysers, CA",
+   "2026-11-30 06:08:03 (UTC)",
+   "3.2 km"
+  ],
+  [
+   "4.0",
+   "281 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:07:52 (UTC)",
+   "1.2 km"
+  ],
+  [
+   "4.2",
+   "290 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:04:56 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.0",
+   "263 km ESE of Attu Station, Alaska",
+   "2026-11-30 05:59:58 (UTC)",
+   "6.3 km"
+  ],
+  [
+   "3.7",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 05:55:50 (UTC)",
+   "16.9 km"
+  ],
+  [
+   "0.6",
+   "85 km NNW of Karluk, Alaska",
+   "2026-11-30 05:54:39 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "3.9",
+   "277 km ESE of Attu Station, Alaska",
+   "2026-11-30 05:54:14 (UTC)",
+   "1.2 km"
+  ],
+  [
+   "4.1",
+   "289 km ESE of Attu Station, Alaska",
+   "2026-11-30 05:52:36 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.3",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 05:47:08 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "1.0",
+   "16 km NW of Midland, Texas",
+   "2026-11-30 05:46:59 (UTC)",
+   "7.2 km"
+  ],
+  [
+   "2.9",
+   "111 km SE of Akhiok, Alaska",
+   "2026-11-30 05:45:46 (UTC)",
+   "28.4 km"
+  ],
+  [
+   "1.2",
+   "94 km N of Karluk, Alaska",
+   "2026-11-30 05:43:32 (UTC)",
+   "2.0 km"
+  ],
+  [
+   "3.6",
+   "112 km SE of Akhiok, Alaska",
+   "2026-11-30 07:19:20 (UTC)",
+   "29.1 km"
+  ],
+  [
+   "3.1",
+   "103 km SE of Akhiok, Alaska",
+   "2026-11-30 07:18:43 (UTC)",
+   "32.5 km"
+  ],
+  [
+   "4.2",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 07:14:43 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "5.2",
+   "Kermadec Islands region",
+   "2026-11-30 07:12:25 (UTC)",
+   "93.4 km"
+  ],
+  [
+   "4.3",
+   "274 km ESE of Attu Station, Alaska",
+   "2026-11-30 07:08:26 (UTC)",
+   "10.5 km"
+  ],
+  [
+   "4.5",
+   "276 km ESE of Attu Station, Alaska",
+   "2026-11-30 07:07:25 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "2.3",
+   "2 km S of Hermitage, Tennessee",
+   "2026-11-30 07:05:17 (UTC)",
+   "8.3 km"
+  ],
+  [
+   "4.9",
+   "296 km ESE of Attu Station, Alaska",
+   "2026-11-30 07:04:42 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "1.6",
+   "59 km S of Whites City, New Mexico",
+   "2026-11-30 07:01:12 (UTC)",
+   "6.4 km"
+  ],
+  [
+   "1.0",
+   "18 km WSW of Ocotillo Wells, CA",
+   "2026-11-30 06:59:34 (UTC)",
+   "11.9 km"
+  ],
+  [
+   "4.4",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 06:55:31 (UTC)",
+   "8.8 km"
+  ],
+  [
+   "5.4",
+   "287 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:52:54 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "1.1",
+   "5 km NW of The Geysers, CA",
+   "2026-11-30 06:51:57 (UTC)",
+   "2.7 km"
+  ],
+  [
+   "1.1",
+   "5 km NW of The Geysers, CA",
+   "2026-11-30 06:47:48 (UTC)",
+   "3.0 km"
+  ],
+  [
+   "1.1",
+   "85 km NNW of Karluk, Alaska",
+   "2026-11-30 06:45:52 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "4.2",
+   "251 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:44:38 (UTC)",
+   "2.5 km"
+  ],
+  [
+   "3.6",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 06:41:43 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.4",
+   "280 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:37:29 (UTC)",
+   "8.8 km"
+  ],
+  [
+   "1.1",
+   "93 km N of Karluk, Alaska",
+   "2026-11-30 06:30:46 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "1.1",
+   "6 km E of Topanga, CA",
+   "2026-11-30 06:25:17 (UTC)",
+   "8.6 km"
+  ],
+  [
+   "4.9",
+   "283 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:25:01 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.3",
+   "283 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:21:43 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.2",
+   "270 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:16:42 (UTC)",
+   "3.6 km"
+  ],
+  [
+   "4.0",
+   "298 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:14:39 (UTC)",
+   "12.0 km"
+  ],
+  [
+   "2.0",
+   "15 km SE of Lake Pillsbury, CA",
+   "2026-11-30 06:13:18 (UTC)",
+   "3.6 km"
+  ],
+  [
+   "4.1",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 06:10:03 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "0.8",
+   "5 km NW of The Geysers, CA",
+   "2026-11-30 06:08:03 (UTC)",
+   "3.2 km"
+  ],
+  [
+   "4.0",
+   "281 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:07:52 (UTC)",
+   "1.2 km"
+  ],
+  [
+   "4.2",
+   "290 km ESE of Attu Station, Alaska",
+   "2026-11-30 06:04:56 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.0",
+   "263 km ESE of Attu Station, Alaska",
+   "2026-11-30 05:59:58 (UTC)",
+   "6.3 km"
+  ],
+  [
+   "3.7",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 05:55:50 (UTC)",
+   "16.9 km"
+  ],
+  [
+   "0.6",
+   "85 km NNW of Karluk, Alaska",
+   "2026-11-30 05:54:39 (UTC)",
+   "5.0 km"
+  ],
+  [
+   "3.9",
+   "277 km ESE of Attu Station, Alaska",
+   "2026-11-30 05:54:14 (UTC)",
+   "1.2 km"
+  ],
+  [
+   "4.1",
+   "289 km ESE of Attu Station, Alaska",
+   "2026-11-30 05:52:36 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.3",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 05:47:08 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "1.0",
+   "16 km NW of Midland, Texas",
+   "2026-11-30 05:46:59 (UTC)",
+   "7.2 km"
+  ],
+  [
+   "2.9",
+   "111 km SE of Akhiok, Alaska",
+   "2026-11-30 05:45:46 (UTC)",
+   "28.4 km"
+  ],
+  [
+   "1.2",
+   "94 km N of Karluk, Alaska",
+   "2026-11-30 05:43:32 (UTC)",
+   "2.0 km"
+  ],
+  [
+   "1.6",
+   "25 km SE of Chickaloon, Alaska",
+   "2026-11-30 05:43:04 (UTC)",
+   "10.6 km"
+  ],
+  [
+   "2.3",
+   "42 km NNW of Petersville, Alaska",
+   "2026-11-30 05:40:41 (UTC)",
+   "97.4 km"
+  ],
+  [
+   "3.7",
+   "285 km ESE of Attu Station, Alaska",
+   "2026-11-30 05:30:58 (UTC)",
+   "18.9 km"
+  ],
+  [
+   "1.6",
+   "41 km NNW of Ivanof Bay, Alaska",
+   "2026-11-30 05:25:23 (UTC)",
+   "38.3 km"
+  ],
+  [
+   "0.7",
+   "12 km N of Parkfield, CA",
+   "2026-11-30 05:25:00 (UTC)",
+   "1.9 km"
+  ],
+  [
+   "1.9",
+   "27 km NW of Susitna, Alaska",
+   "2026-11-30 05:24:48 (UTC)",
+   "61.2 km"
+  ],
+  [
+   "0.7",
+   "16 km NE of Hollister, CA",
+   "2026-11-30 05:24:13 (UTC)",
+   "5.8 km"
+  ],
+  [
+   "1.0",
+   "84 km NNW of Karluk, Alaska",
+   "2026-11-30 05:22:16 (UTC)",
+   "1.9 km"
+  ],
+  [
+   "5.3",
+   "281 km ESE of Attu Station, Alaska",
+   "2026-11-30 05:21:59 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "1.7",
+   "10 km S of Pāhala, Hawaii",
+   "2026-11-30 05:19:22 (UTC)",
+   "29.5 km"
+  ],
+  [
+   "5.0",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 05:18:25 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.1",
+   "278 km ESE of Attu Station, Alaska",
+   "2026-11-30 05:15:48 (UTC)",
+   "6.0 km"
+  ],
+  [
+   "3.9",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 05:15:13 (UTC)",
+   "6.3 km"
+  ],
+  [
+   "4.2",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 05:12:54 (UTC)",
+   "2.3 km"
+  ],
+  [
+   "3.9",
+   "291 km ESE of Attu Station, Alaska",
+   "2026-11-30 05:10:27 (UTC)",
+   "4.6 km"
+  ],
+  [
+   "4.0",
+   "295 km ESE of Attu Station, Alaska",
+   "2026-11-30 05:09:27 (UTC)",
+   "1.1 km"
+  ],
+  [
+   "1.0",
+   "0 km NNE of Garden City, Texas",
+   "2026-11-30 05:08:28 (UTC)",
+   "2.2 km"
+  ],
+  [
+   "0.9",
+   "6 km NW of Rialto, CA",
+   "2026-11-30 05:07:11 (UTC)",
+   "8.9 km"
+  ],
+  [
+   "4.2",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 05:04:36 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "2.0",
+   "98 km S of McCarthy, Alaska",
+   "2026-11-30 04:58:57 (UTC)",
+   "19.4 km"
+  ],
+  [
+   "4.4",
+   "280 km ESE of Attu Station, Alaska",
+   "2026-11-30 04:57:45 (UTC)",
+   "9.4 km"
+  ],
+  [
+   "4.8",
+   "272 km ESE of Attu Station, Alaska",
+   "2026-11-30 04:55:15 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.1",
+   "287 km ESE of Attu Station, Alaska",
+   "2026-11-30 04:53:58 (UTC)",
+   "9.1 km"
+  ],
+  [
+   "1.9",
+   "8 km WSW of Manhattan Beach, CA",
+   "2026-11-30 04:46:57 (UTC)",
+   "13.4 km"
+  ],
+  [
+   "4.4",
+   "279 km ESE of Attu Station, Alaska",
+   "2026-11-30 04:38:53 (UTC)",
+   "8.4 km"
+  ],
+  [
+   "4.7",
+   "292 km ESE of Attu Station, Alaska",
+   "2026-11-30 04:36:02 (UTC)",
+   "15.1 km"
+  ],
+  [
+   "4.2",
+   "284 km ESE of Attu Station, Alaska",
+   "2026-11-30 04:32:33 (UTC)",
+   "5.7 km"
+  ],
+  [
+   "4.3",
+   "274 km ESE of Attu Station, Alaska",
+   "2026-11-30 04:29:20 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.2",
+   "284 km ESE of Attu Station, Alaska",
+   "2026-11-30 04:28:24 (UTC)",
+   "16.1 km"
+  ],
+  [
+   "3.8",
+   "285 km ESE of Attu Station, Alaska",
+   "2026-11-30 04:25:20 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "1.3",
+   "8 km NW of The Geysers, CA",
+   "2026-11-30 04:20:47 (UTC)",
+   "1.7 km"
+  ],
+  [
+   "4.4",
+   "271 km ESE of Attu Station, Alaska",
+   "2026-11-30 04:19:53 (UTC)",
+   "3.9 km"
+  ],
+  [
+   "4.2",
+   "288 km ESE of Attu Station, Alaska",
+   "2026-11-30 04:18:50 (UTC)",
+   "7.7 km"
+  ],
+  [
+   "4.3",
+   "292 km ESE of Attu Station, Alaska",
+   "2026-11-30 04:09:43 (UTC)",
+   "7.0 km"
+  ],
+  [
+   "4.2",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 04:04:25 (UTC)",
+   "2.4 km"
+  ],
+  [
+   "4.4",
+   "293 km ESE of Attu Station, Alaska",
+   "2026-11-30 03:54:52 (UTC)",
+   "10.0 km"
+  ],
+  [
+   "4.1",
+   "294 km ESE of Attu Station, Alaska",
+   "2026-11-30 03:54:31 (UTC)",
+   "24.4 km"
+  ],
+  [
+   "4.6",
+   "15 km S of Karluk, Alaska",
+   "2026-11-30 03:51:59 (UTC)",
+   "28.4 km"
+  ],
+  [
+   "4.1",
+   "Rat Islands, Aleutian Islands, Alaska",
+   "2026-11-30 03:51:22 (UTC)",
+   "8.6 km"
+  ],
+  [
+   "4.8",
+   "293 km ESE of Attu Station, Alaska",
+   "2026-11-30 03:47:17 (UTC)",
+   "10.8 km"
+  ],
+  [
+   "1.8",
+   "55 km NW of Toyah, Texas",
+   "2026-11-30 03:44:34 (UTC)",
+   "6.8 km"
+  ]
+ ]
+}

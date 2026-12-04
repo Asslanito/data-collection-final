@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/runs/
+airflow-home/
+*.tmp
+.build/
+*.inspect.ndjson
+dist/

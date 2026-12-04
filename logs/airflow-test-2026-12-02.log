@@ -1,0 +1,7 @@
+run_id=manual__2026-12-02T01:27:35.644596+00:00 stage=scrape output=/mnt/c/Users/Aslan/Documents/ChatGPT/IT project/usgs-earthquakes/data/runs/734cdbe4412570b7887d198e0b846444816ab023b3b032f22d59e7571da52327
+2026-12-02 06:27:42,494 INFO Browser batches=12 raw rows=930 distinct displayed rows=504
+run_id=manual__2026-12-02T01:27:35.644596+00:00 stage=clean output=/mnt/c/Users/Aslan/Documents/ChatGPT/IT project/usgs-earthquakes/data/runs/734cdbe4412570b7887d198e0b846444816ab023b3b032f22d59e7571da52327
+2026-12-02 06:27:42,801 INFO Rows kept=504 duplicates removed=426 invalid=0
+run_id=manual__2026-12-02T01:27:35.644596+00:00 stage=load output=/mnt/c/Users/Aslan/Documents/ChatGPT/IT project/usgs-earthquakes/data/runs/734cdbe4412570b7887d198e0b846444816ab023b3b032f22d59e7571da52327
+2026-12-02 06:27:43,127 INFO SQLite committed 504 events
+2026-12-02T01:27:43.183681Z [info     ] DagRun Finished: dag_id=usgs_daily, logical_date=2026-12-02 01:27:35.191939+00:00, run_id=manual__2026-12-02T01:27:35.644596+00:00, run_start_date=2026-12-02 01:27:35.688658+00:00, run_end_date=2026-12-02 01:27:43.183357+00:00, run_duration=7.494699, state=success, run_type=manual, data_interval_start=2026-12-02 01:27:35.191939+00:00, data_interval_end=2026-12-02 01:27:35.191939+00:00, [airflow.models.dagrun.DagRun] loc=dagrun.py:1449
