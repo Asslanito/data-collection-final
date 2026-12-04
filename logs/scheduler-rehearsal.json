@@ -1,3 +1,26 @@
-2026-12-04T14:49:22.711595Z [warning  ] FileType is deprecated. Simply open files after parsing arguments. [py.warnings] category=PendingDeprecationWarning filename=/opt/usgs-airflow-env/lib/python3.14/site-packages/airflow/cli/cli_config.py lineno=662
-2026-12-04T14:49:22.713133Z [warning  ] FileType is deprecated. Simply open files after parsing arguments. [py.warnings] category=PendingDeprecationWarning filename=/opt/usgs-airflow-env/lib/python3.14/site-packages/airflow/cli/cli_config.py lineno=889
-[{"dag_id": "usgs_daily", "logical_date": "", "task_id": "scrape", "state": "success", "start_date": "2026-12-04T14:48:41.455671+00:00", "end_date": "2026-12-04T14:48:46.318491+00:00"}, {"dag_id": "usgs_daily", "logical_date": "", "task_id": "clean", "state": "success", "start_date": "2026-12-04T14:48:46.499178+00:00", "end_date": "2026-12-04T14:48:46.962937+00:00"}, {"dag_id": "usgs_daily", "logical_date": "", "task_id": "load", "state": "success", "start_date": "2026-12-04T14:48:47.575036+00:00", "end_date": "2026-12-04T14:48:48.086250+00:00"}]
+[
+  {
+    "dag_id": "usgs_daily",
+    "logical_date": "",
+    "task_id": "scrape",
+    "state": "success",
+    "start_date": "2026-12-04T14:48:41.455671+00:00",
+    "end_date": "2026-12-04T14:48:46.318491+00:00"
+  },
+  {
+    "dag_id": "usgs_daily",
+    "logical_date": "",
+    "task_id": "clean",
+    "state": "success",
+    "start_date": "2026-12-04T14:48:46.499178+00:00",
+    "end_date": "2026-12-04T14:48:46.962937+00:00"
+  },
+  {
+    "dag_id": "usgs_daily",
+    "logical_date": "",
+    "task_id": "load",
+    "state": "success",
+    "start_date": "2026-12-04T14:48:47.575036+00:00",
+    "end_date": "2026-12-04T14:48:48.086250+00:00"
+  }
+]

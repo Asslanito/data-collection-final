@@ -14,17 +14,19 @@ Run the commands from the directory containing this README. The collector uses P
 ```powershell
 py -3.13 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe -m src.pipeline all
+.\.venv\Scripts\python.exe -m src.pipeline all --output data/runs/demo
+.\.venv\Scripts\python.exe -m src.verify data/runs/demo
 ```
 
-If using the prepared local environment, only the last command is needed. On Linux:
+If using the prepared local environment, run the last two commands. On Linux:
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
+python3 -m venv .venv-linux
+source .venv-linux/bin/activate
 python -m pip install -r requirements.txt
 python -m playwright install --with-deps chromium
-python -m src.pipeline all
+python -m src.pipeline all --output data/runs/demo
+python -m src.verify data/runs/demo
 ```
 
 The independent stage names are `scrape`, `clean` and `load`. Use `--output PATH` on each stage to write a separate snapshot. The default target is 500 distinct rendered rows. Counts can exceed the target because the collector keeps the final batch in full.
@@ -56,19 +58,17 @@ PRAGMA integrity_check;
 
 ## Run the daily Airflow workflow
 
-Use Linux or WSL2. On a single host, start in the project directory with the Linux environment from the previous section active. Set these variables in every shell that runs Airflow. This example uses Python 3.13.
+Use Linux or WSL2. On a single host, start in the project directory with the Linux environment from the previous section active. Load the project settings in every shell that runs Airflow. This example uses Python 3.13.
 
 ```bash
-export USGS_PROJECT_DIR="$PWD"
-export AIRFLOW_HOME="$PWD/airflow-home"
-export AIRFLOW__CORE__DAGS_FOLDER="$PWD/dags"
-export AIRFLOW__CORE__LOAD_EXAMPLES=False
+source demo/env.sh
 python -m pip install "apache-airflow==3.4.0" \
   --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-3.4.0/constraints-3.13.txt"
 airflow standalone
 ```
 
-Open the address printed by Airflow, enable `usgs_daily` and trigger a run. The daily schedule is midnight UTC. It allows one active run, retries failed tasks twice, and executes `scrape`, `clean` and `load` in order. A run uses its own directory under `data/runs/`, printed in the task log. A worker needs browser dependencies, network access and access to the project and output directories. Inspect the Airflow run state and individual task logs to verify completion. The bundled data came from the local CLI. DAG syntax was checked separately.
+Open the address printed by Airflow, enable `usgs_daily` and trigger a run. The daily schedule is midnight UTC. It allows one active run, retries failed tasks twice, and executes `scrape`, `clean` and `load` in order. A run uses its own directory under `data/runs/`, printed in the task log. A worker needs browser dependencies, network access and access to the project and output directories. Inspect the Airflow run state and individual task logs to verify completion. The bundled data came from the local CLI.
+
 ## Verified Airflow test
 
 On 2 December 2026, `airflow dags test usgs_daily` executed all three tasks on Ubuntu under WSL2 with Python 3.14 and Airflow 3.4.0. The [run log excerpt](logs/airflow-test-2026-12-02.log) records 930 raw rows, 426 duplicate rows and 504 committed events. Independent checks on the database from that run found 504 distinct fingerprints and returned `ok` from `PRAGMA integrity_check`. Airflow recorded the run as manual. The scheduler was not started for this test.
